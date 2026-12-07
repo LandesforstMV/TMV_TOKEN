@@ -2,7 +2,7 @@ name: Update Events JSON
 
 on:
   schedule:
-    - cron: '0 */2 * * *' # Läuft alle 2 Stunden (zur vollen Stunde)
+    - cron: '0 */24 * * *' # Läuft alle 24 Stunden (zur vollen Stunde)
   workflow_dispatch: # Ermöglicht den manuellen Start über den GitHub-Tab "Actions"
 
 jobs:
