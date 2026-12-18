@@ -2507,7 +2507,7 @@
       "dc:entityUrl": "https://contenthub.tmv.de/api/v4/things/909c14aa-91b8-4b83-9ecb-f9cffa60eb4d?language=de",
       "dct:modified": "2026-11-22T03:27:53.119+01:00",
       "dct:created": "2026-10-20T14:32:28.532+02:00",
-      "dc:touched": "2026-12-17T05:28:47.086+01:00",
+      "dc:touched": "2026-12-17T14:27:05.824+01:00",
       "dc:multilingual": true,
       "dc:translation": [
         "de",
@@ -3083,7 +3083,7 @@
       "dc:slugifiedName": "waldarbeitermeisterschaft-2027"
     },
     {
-      "@id": "b33547f2-7051-4457-bfab-ddac001ad394",
+      "@id": "6b7ef75b-dd8a-4f20-a9f0-a05e48c75532",
       "@type": [
         "Place",
         "Organization",
@@ -3099,19 +3099,27 @@
       ],
       "dc:classification": [
         {
-          "@id": "2b3bb10e-e831-4cbf-b209-2e6383a837cd",
+          "@id": "275963d5-85f9-4ca8-b937-fb0b7beecc29",
           "@type": "skos:Concept"
         },
         {
-          "@id": "8d03d556-19bb-4089-ac24-e5942d7b9d6a",
+          "@id": "6a49109c-8f4a-4c6b-9a2f-59f3b75db9ae",
           "@type": "skos:Concept"
         },
         {
-          "@id": "88c4151d-4c89-46d3-bb7c-3ea08c300dca",
+          "@id": "46b37871-6e89-40a5-a011-61ff1d1cd58e",
           "@type": "skos:Concept"
         },
         {
-          "@id": "fc51ff85-0507-49f8-8e33-d5e94e91bbd9",
+          "@id": "37f61522-9045-414f-a67d-44d87c714937",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "d86c31b2-41de-4cbf-a6ba-50719d00f62f",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "27e4ab2a-79ad-4d62-9d24-bfaea4cbe3e8",
           "@type": "skos:Concept"
         },
         {
@@ -3119,74 +3127,31 @@
           "@type": "skos:Concept"
         }
       ],
-      "name": "MeLa - Landwirtschaftsausstellung in Mühlengeez",
+      "name": "Forstamt Billenhagen",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Leute-Wiese 10",
-        "postalCode": "18276",
-        "addressLocality": "Mühlengeez",
-        "@id": "b33547f2-7051-4457-bfab-55e1981e4a0b"
+        "streetAddress": "Billenhagen 3",
+        "postalCode": "18182",
+        "addressLocality": "Blankenhagen",
+        "@id": "6b7ef75b-dd8a-4f20-a9f0-2813d0c3ccad",
+        "telephone": "+49 38224447810",
+        "email": "billenhagen@lfoa-mv.de",
+        "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/billenhagen/"
       },
       "geo": {
-        "longitude": 12.05056,
-        "@id": "b33547f2-7051-4457-bfab-316d74f933b8",
+        "longitude": 12.3584,
+        "@id": "6b7ef75b-dd8a-4f20-a9f0-4c9f3c24b51e",
         "@type": "GeoCoordinates",
-        "latitude": 53.76862
+        "latitude": 54.12363
       },
-      "dc:slug": "mela-landwirtschaftsausstellung-in-muehlengeez",
+      "dc:slug": "landesforstanstalt-m-v-forstamt-billenhagen",
       "dc:contentScore": [
         {
           "@type": "PropertyValue",
           "identifier": "internalContentScore",
           "name": "Interner Content Score",
-          "@id": "b33547f2-7051-4457-bfab-ee7413f12ead",
+          "@id": "6b7ef75b-dd8a-4f20-a9f0-93865b2ca80b",
           "value": 61.0,
-          "minValue": 0,
-          "maxValue": 100
-        }
-      ]
-    },
-    {
-      "@id": "824386f2-a4f4-4fe1-b765-54fdee0ed4af",
-      "@type": [
-        "Place",
-        "Organization",
-        "LocalBusiness",
-        "dcls:LocalBusiness"
-      ],
-      "dc:multilingual": true,
-      "dc:translation": [
-        "de",
-        "en",
-        "pl",
-        "nl"
-      ],
-      "dc:classification": [
-        {
-          "@id": "8d03d556-19bb-4089-ac24-e5942d7b9d6a",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
-          "@type": "skos:Concept"
-        }
-      ],
-      "name": "Landesforstanstalt Mecklenburg-Vorpommern, Forstamt Grevesmühlen",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Forsthof an der B 105",
-        "postalCode": "23936",
-        "addressLocality": "Gostorf",
-        "@id": "824386f2-a4f4-4fe1-b765-dcb0760a4d30"
-      },
-      "dc:slug": "landesforstanstalt-mecklenburg-vorpommern-forstamt-grevesmuehlen",
-      "dc:contentScore": [
-        {
-          "@type": "PropertyValue",
-          "identifier": "internalContentScore",
-          "name": "Interner Content Score",
-          "@id": "824386f2-a4f4-4fe1-b765-6725fde52996",
-          "value": 36.0,
           "minValue": 0,
           "maxValue": 100
         }
@@ -3268,6 +3233,76 @@
       ]
     },
     {
+      "@id": "8b06e51a-744d-4326-95b2-d0712bfefa28",
+      "@type": [
+        "Place",
+        "Organization",
+        "LocalBusiness",
+        "dcls:LocalBusiness"
+      ],
+      "dc:multilingual": true,
+      "dc:translation": [
+        "de",
+        "en",
+        "pl",
+        "nl"
+      ],
+      "dc:classification": [
+        {
+          "@id": "485a1c62-2a60-401c-a94b-ba3927938bec",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "7f52ce84-9303-4612-a087-7a8fdce75a97",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "f3867e41-e526-4dfa-a105-e04f61f87404",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "ea4ff6dc-6a35-4c6f-ad4f-1e90a0cf29d4",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "fc51ff85-0507-49f8-8e33-d5e94e91bbd9",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
+          "@type": "skos:Concept"
+        }
+      ],
+      "name": "Revierförsterei Carlshof",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Carlshof 1",
+        "postalCode": "17237",
+        "addressLocality": "Blumenholz",
+        "@id": "8b06e51a-744d-4326-95b2-583cb3fa63b7",
+        "telephone": "+49 3981 421060",
+        "url": "https://www.wald-mv.de"
+      },
+      "geo": {
+        "longitude": 13.08666,
+        "@id": "8b06e51a-744d-4326-95b2-3cb05f1d1a04",
+        "@type": "GeoCoordinates",
+        "latitude": 53.40734
+      },
+      "dc:slug": "weihnachtsbaumverkauf-an-der-revierfoersterei-carlshof",
+      "dc:contentScore": [
+        {
+          "@type": "PropertyValue",
+          "identifier": "internalContentScore",
+          "name": "Interner Content Score",
+          "@id": "8b06e51a-744d-4326-95b2-e3a938150711",
+          "value": 61.0,
+          "minValue": 0,
+          "maxValue": 100
+        }
+      ]
+    },
+    {
       "@id": "770ce6d3-956f-48f4-98c1-84b76ab4157b",
       "@type": [
         "CreativeWork",
@@ -3343,73 +3378,6 @@
       ]
     },
     {
-      "@id": "bf6dd6cb-012a-45e3-aa07-5ca1dfcaafc0",
-      "@type": [
-        "Place",
-        "Organization",
-        "LocalBusiness",
-        "dcls:LocalBusiness"
-      ],
-      "dc:multilingual": true,
-      "dc:translation": [
-        "de",
-        "en",
-        "pl",
-        "nl"
-      ],
-      "dc:classification": [
-        {
-          "@id": "aaa65c65-8b6a-450f-bcb1-840cc599e6d5",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "f10ca8c4-85e2-4e4a-a09b-440fc97a7b10",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "88c4151d-4c89-46d3-bb7c-3ea08c300dca",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "fc51ff85-0507-49f8-8e33-d5e94e91bbd9",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
-          "@type": "skos:Concept"
-        }
-      ],
-      "name": "Forstamt Dargun",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Dorfstraße 69",
-        "postalCode": "17179",
-        "addressLocality": "Finkenthal",
-        "@id": "bf6dd6cb-012a-45e3-aa07-d4ec47ce365f",
-        "telephone": "039971/3093-0",
-        "email": "dargun@lfoa-mv.de",
-        "url": "https://www.wald-mv.de"
-      },
-      "geo": {
-        "longitude": 12.78295,
-        "@id": "bf6dd6cb-012a-45e3-aa07-b060ab294fec",
-        "@type": "GeoCoordinates",
-        "latitude": 53.94184
-      },
-      "dc:slug": "forstamt-dargun-1",
-      "dc:contentScore": [
-        {
-          "@type": "PropertyValue",
-          "identifier": "internalContentScore",
-          "name": "Interner Content Score",
-          "@id": "bf6dd6cb-012a-45e3-aa07-6f79cc2152f9",
-          "value": 61.0,
-          "minValue": 0,
-          "maxValue": 100
-        }
-      ]
-    },
-    {
       "@id": "4e7b9354-686f-4af7-8d86-d59b5cbd64f3",
       "@type": [
         "Place",
@@ -3471,148 +3439,6 @@
           "identifier": "internalContentScore",
           "name": "Interner Content Score",
           "@id": "4e7b9354-686f-4af7-8d86-e6434f5699ca",
-          "value": 61.0,
-          "minValue": 0,
-          "maxValue": 100
-        }
-      ]
-    },
-    {
-      "@id": "f6124d85-2413-443a-9837-24f1ed01a125",
-      "@type": [
-        "Place",
-        "Organization",
-        "LocalBusiness",
-        "dcls:LocalBusiness"
-      ],
-      "dc:multilingual": true,
-      "dc:translation": [
-        "de",
-        "en",
-        "pl",
-        "nl"
-      ],
-      "dc:classification": [
-        {
-          "@id": "b17463be-09cc-499b-adac-490775f1514e",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "f8b6493a-be80-4094-bde6-29269acfe53c",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "f3867e41-e526-4dfa-a105-e04f61f87404",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "fc51ff85-0507-49f8-8e33-d5e94e91bbd9",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
-          "@type": "skos:Concept"
-        }
-      ],
-      "name": "Landesforstanstalt M-V",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Fritz-Reuter Platz 9",
-        "postalCode": "17139",
-        "addressLocality": "Malchin",
-        "@id": "f6124d85-2413-443a-9837-acbc750538ba",
-        "telephone": "0173-3461221",
-        "email": "tomke.devries@lfoa-mv.de",
-        "url": "https://www.wald-mv.de"
-      },
-      "geo": {
-        "longitude": 12.7546,
-        "@id": "f6124d85-2413-443a-9837-c83099e24109",
-        "@type": "GeoCoordinates",
-        "latitude": 53.74088
-      },
-      "dc:slug": "landesforstanstalt-m-v",
-      "dc:contentScore": [
-        {
-          "@type": "PropertyValue",
-          "identifier": "internalContentScore",
-          "name": "Interner Content Score",
-          "@id": "f6124d85-2413-443a-9837-1729feea5c1c",
-          "value": 61.0,
-          "minValue": 0,
-          "maxValue": 100
-        }
-      ]
-    },
-    {
-      "@id": "6b7ef75b-dd8a-4f20-a9f0-a05e48c75532",
-      "@type": [
-        "Place",
-        "Organization",
-        "LocalBusiness",
-        "dcls:LocalBusiness"
-      ],
-      "dc:multilingual": true,
-      "dc:translation": [
-        "de",
-        "en",
-        "pl",
-        "nl"
-      ],
-      "dc:classification": [
-        {
-          "@id": "275963d5-85f9-4ca8-b937-fb0b7beecc29",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "6a49109c-8f4a-4c6b-9a2f-59f3b75db9ae",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "46b37871-6e89-40a5-a011-61ff1d1cd58e",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "37f61522-9045-414f-a67d-44d87c714937",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "d86c31b2-41de-4cbf-a6ba-50719d00f62f",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "27e4ab2a-79ad-4d62-9d24-bfaea4cbe3e8",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
-          "@type": "skos:Concept"
-        }
-      ],
-      "name": "Forstamt Billenhagen",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Billenhagen 3",
-        "postalCode": "18182",
-        "addressLocality": "Blankenhagen",
-        "@id": "6b7ef75b-dd8a-4f20-a9f0-2813d0c3ccad",
-        "telephone": "+49 38224447810",
-        "email": "billenhagen@lfoa-mv.de",
-        "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/billenhagen/"
-      },
-      "geo": {
-        "longitude": 12.3584,
-        "@id": "6b7ef75b-dd8a-4f20-a9f0-4c9f3c24b51e",
-        "@type": "GeoCoordinates",
-        "latitude": 54.12363
-      },
-      "dc:slug": "landesforstanstalt-m-v-forstamt-billenhagen",
-      "dc:contentScore": [
-        {
-          "@type": "PropertyValue",
-          "identifier": "internalContentScore",
-          "name": "Interner Content Score",
-          "@id": "6b7ef75b-dd8a-4f20-a9f0-93865b2ca80b",
           "value": 61.0,
           "minValue": 0,
           "maxValue": 100
@@ -3771,7 +3597,7 @@
       ]
     },
     {
-      "@id": "8b06e51a-744d-4326-95b2-d0712bfefa28",
+      "@id": "bf6dd6cb-012a-45e3-aa07-5ca1dfcaafc0",
       "@type": [
         "Place",
         "Organization",
@@ -3787,19 +3613,15 @@
       ],
       "dc:classification": [
         {
-          "@id": "485a1c62-2a60-401c-a94b-ba3927938bec",
+          "@id": "aaa65c65-8b6a-450f-bcb1-840cc599e6d5",
           "@type": "skos:Concept"
         },
         {
-          "@id": "7f52ce84-9303-4612-a087-7a8fdce75a97",
+          "@id": "f10ca8c4-85e2-4e4a-a09b-440fc97a7b10",
           "@type": "skos:Concept"
         },
         {
-          "@id": "f3867e41-e526-4dfa-a105-e04f61f87404",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "ea4ff6dc-6a35-4c6f-ad4f-1e90a0cf29d4",
+          "@id": "88c4151d-4c89-46d3-bb7c-3ea08c300dca",
           "@type": "skos:Concept"
         },
         {
@@ -3811,29 +3633,207 @@
           "@type": "skos:Concept"
         }
       ],
-      "name": "Revierförsterei Carlshof",
+      "name": "Forstamt Dargun",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Carlshof 1",
-        "postalCode": "17237",
-        "addressLocality": "Blumenholz",
-        "@id": "8b06e51a-744d-4326-95b2-583cb3fa63b7",
-        "telephone": "+49 3981 421060",
+        "streetAddress": "Dorfstraße 69",
+        "postalCode": "17179",
+        "addressLocality": "Finkenthal",
+        "@id": "bf6dd6cb-012a-45e3-aa07-d4ec47ce365f",
+        "telephone": "039971/3093-0",
+        "email": "dargun@lfoa-mv.de",
         "url": "https://www.wald-mv.de"
       },
       "geo": {
-        "longitude": 13.08666,
-        "@id": "8b06e51a-744d-4326-95b2-3cb05f1d1a04",
+        "longitude": 12.78295,
+        "@id": "bf6dd6cb-012a-45e3-aa07-b060ab294fec",
         "@type": "GeoCoordinates",
-        "latitude": 53.40734
+        "latitude": 53.94184
       },
-      "dc:slug": "weihnachtsbaumverkauf-an-der-revierfoersterei-carlshof",
+      "dc:slug": "forstamt-dargun-1",
       "dc:contentScore": [
         {
           "@type": "PropertyValue",
           "identifier": "internalContentScore",
           "name": "Interner Content Score",
-          "@id": "8b06e51a-744d-4326-95b2-e3a938150711",
+          "@id": "bf6dd6cb-012a-45e3-aa07-6f79cc2152f9",
+          "value": 61.0,
+          "minValue": 0,
+          "maxValue": 100
+        }
+      ]
+    },
+    {
+      "@id": "824386f2-a4f4-4fe1-b765-54fdee0ed4af",
+      "@type": [
+        "Place",
+        "Organization",
+        "LocalBusiness",
+        "dcls:LocalBusiness"
+      ],
+      "dc:multilingual": true,
+      "dc:translation": [
+        "de",
+        "en",
+        "pl",
+        "nl"
+      ],
+      "dc:classification": [
+        {
+          "@id": "8d03d556-19bb-4089-ac24-e5942d7b9d6a",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
+          "@type": "skos:Concept"
+        }
+      ],
+      "name": "Landesforstanstalt Mecklenburg-Vorpommern, Forstamt Grevesmühlen",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Forsthof an der B 105",
+        "postalCode": "23936",
+        "addressLocality": "Gostorf",
+        "@id": "824386f2-a4f4-4fe1-b765-dcb0760a4d30"
+      },
+      "dc:slug": "landesforstanstalt-mecklenburg-vorpommern-forstamt-grevesmuehlen",
+      "dc:contentScore": [
+        {
+          "@type": "PropertyValue",
+          "identifier": "internalContentScore",
+          "name": "Interner Content Score",
+          "@id": "824386f2-a4f4-4fe1-b765-6725fde52996",
+          "value": 36.0,
+          "minValue": 0,
+          "maxValue": 100
+        }
+      ]
+    },
+    {
+      "@id": "b33547f2-7051-4457-bfab-ddac001ad394",
+      "@type": [
+        "Place",
+        "Organization",
+        "LocalBusiness",
+        "dcls:LocalBusiness"
+      ],
+      "dc:multilingual": true,
+      "dc:translation": [
+        "de",
+        "en",
+        "pl",
+        "nl"
+      ],
+      "dc:classification": [
+        {
+          "@id": "2b3bb10e-e831-4cbf-b209-2e6383a837cd",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "8d03d556-19bb-4089-ac24-e5942d7b9d6a",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "88c4151d-4c89-46d3-bb7c-3ea08c300dca",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "fc51ff85-0507-49f8-8e33-d5e94e91bbd9",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
+          "@type": "skos:Concept"
+        }
+      ],
+      "name": "MeLa - Landwirtschaftsausstellung in Mühlengeez",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Leute-Wiese 10",
+        "postalCode": "18276",
+        "addressLocality": "Mühlengeez",
+        "@id": "b33547f2-7051-4457-bfab-55e1981e4a0b"
+      },
+      "geo": {
+        "longitude": 12.05056,
+        "@id": "b33547f2-7051-4457-bfab-316d74f933b8",
+        "@type": "GeoCoordinates",
+        "latitude": 53.76862
+      },
+      "dc:slug": "mela-landwirtschaftsausstellung-in-muehlengeez",
+      "dc:contentScore": [
+        {
+          "@type": "PropertyValue",
+          "identifier": "internalContentScore",
+          "name": "Interner Content Score",
+          "@id": "b33547f2-7051-4457-bfab-ee7413f12ead",
+          "value": 61.0,
+          "minValue": 0,
+          "maxValue": 100
+        }
+      ]
+    },
+    {
+      "@id": "f6124d85-2413-443a-9837-24f1ed01a125",
+      "@type": [
+        "Place",
+        "Organization",
+        "LocalBusiness",
+        "dcls:LocalBusiness"
+      ],
+      "dc:multilingual": true,
+      "dc:translation": [
+        "de",
+        "en",
+        "pl",
+        "nl"
+      ],
+      "dc:classification": [
+        {
+          "@id": "b17463be-09cc-499b-adac-490775f1514e",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "f8b6493a-be80-4094-bde6-29269acfe53c",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "f3867e41-e526-4dfa-a105-e04f61f87404",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "fc51ff85-0507-49f8-8e33-d5e94e91bbd9",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
+          "@type": "skos:Concept"
+        }
+      ],
+      "name": "Landesforstanstalt M-V",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Fritz-Reuter Platz 9",
+        "postalCode": "17139",
+        "addressLocality": "Malchin",
+        "@id": "f6124d85-2413-443a-9837-acbc750538ba",
+        "telephone": "0173-3461221",
+        "email": "tomke.devries@lfoa-mv.de",
+        "url": "https://www.wald-mv.de"
+      },
+      "geo": {
+        "longitude": 12.7546,
+        "@id": "f6124d85-2413-443a-9837-c83099e24109",
+        "@type": "GeoCoordinates",
+        "latitude": 53.74088
+      },
+      "dc:slug": "landesforstanstalt-m-v",
+      "dc:contentScore": [
+        {
+          "@type": "PropertyValue",
+          "identifier": "internalContentScore",
+          "name": "Interner Content Score",
+          "@id": "f6124d85-2413-443a-9837-1729feea5c1c",
           "value": 61.0,
           "minValue": 0,
           "maxValue": 100
