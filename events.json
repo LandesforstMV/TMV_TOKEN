@@ -17,745 +17,6 @@
   ],
   "@graph": [
     {
-      "@id": "51ee7fc6-2877-49a7-8ce8-d0ef73288804",
-      "@type": [
-        "Event",
-        "dcls:Event"
-      ],
-      "dc:entityUrl": "https://contenthub.tmv.de/api/v4/things/51ee7fc6-2877-49a7-8ce8-d0ef73288804?language=de",
-      "dct:modified": "2026-12-06T02:12:52.880+01:00",
-      "dct:created": "2026-11-11T05:35:35.596+01:00",
-      "dc:touched": "2026-12-06T02:12:52.880+01:00",
-      "dc:multilingual": true,
-      "dc:translation": [
-        "de",
-        "en",
-        "pl",
-        "nl"
-      ],
-      "dc:classification": [
-        {
-          "@id": "485a1c62-2a60-401c-a94b-ba3927938bec",
-          "@type": "skos:Concept",
-          "dc:multilingual": true,
-          "dc:translation": [
-            "de",
-            "en"
-          ],
-          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/af22b82f-a914-4762-8845-c487efb66df9/concepts/485a1c62-2a60-401c-a94b-ba3927938bec?language=de",
-          "skos:prefLabel": "Blumenholz",
-          "url": "https://www.wikidata.org/wiki/Q20333",
-          "skos:inScheme": {
-            "@id": "af22b82f-a914-4762-8845-c487efb66df9",
-            "@type": "skos:ConceptScheme"
-          },
-          "skos:broader": {
-            "@id": "35f651cb-bed4-43d2-867d-67b631a12a2b",
-            "@type": "skos:Concept"
-          },
-          "skos:ancestors": [
-            {
-              "@id": "35f651cb-bed4-43d2-867d-67b631a12a2b",
-              "@type": "skos:Concept"
-            },
-            {
-              "@id": "3e32853d-1b55-4bcf-99b6-168bd769aabf",
-              "@type": "skos:Concept"
-            },
-            {
-              "@id": "34845a87-4dac-4e96-929b-00d261a84813",
-              "@type": "skos:Concept"
-            },
-            {
-              "@id": "cb76363e-49b1-4dd8-9c37-490d7dddc052",
-              "@type": "skos:Concept"
-            }
-          ],
-          "dct:created": "2024-04-02T14:23:47.433+02:00",
-          "dct:modified": "2026-02-11T08:42:58.223+01:00"
-        },
-        {
-          "@id": "f6c353b6-ff33-4d87-b986-5fa486d50374",
-          "@type": "skos:Concept",
-          "dc:multilingual": true,
-          "dc:translation": [
-            "de",
-            "en",
-            "nl",
-            "pl"
-          ],
-          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/322275f7-055a-471c-8ba9-fbc0dac6aa28/concepts/f6c353b6-ff33-4d87-b986-5fa486d50374?language=de",
-          "skos:prefLabel": "Kulinarik",
-          "skos:inScheme": {
-            "@id": "322275f7-055a-471c-8ba9-fbc0dac6aa28",
-            "@type": "skos:ConceptScheme"
-          },
-          "skos:topConceptOf": {
-            "@id": "322275f7-055a-471c-8ba9-fbc0dac6aa28",
-            "@type": "skos:ConceptScheme"
-          },
-          "dct:created": "2024-04-02T14:23:47.433+02:00",
-          "dct:modified": "2025-10-16T16:09:34.016+02:00"
-        },
-        {
-          "@id": "8d721d10-f7a1-484e-9695-6eebb23ac035",
-          "@type": "skos:Concept",
-          "dc:multilingual": true,
-          "dc:translation": [
-            "de",
-            "en",
-            "nl",
-            "pl"
-          ],
-          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/322275f7-055a-471c-8ba9-fbc0dac6aa28/concepts/8d721d10-f7a1-484e-9695-6eebb23ac035?language=de",
-          "skos:prefLabel": "Natur",
-          "skos:inScheme": {
-            "@id": "322275f7-055a-471c-8ba9-fbc0dac6aa28",
-            "@type": "skos:ConceptScheme"
-          },
-          "skos:topConceptOf": {
-            "@id": "322275f7-055a-471c-8ba9-fbc0dac6aa28",
-            "@type": "skos:ConceptScheme"
-          },
-          "dct:created": "2024-04-02T14:23:47.433+02:00",
-          "dct:modified": "2025-08-28T08:30:34.203+02:00"
-        },
-        {
-          "@id": "f5ccc7de-f92a-4970-9273-68ec7c8b7556",
-          "@type": "skos:Concept",
-          "dc:multilingual": true,
-          "dc:translation": [
-            "de",
-            "en",
-            "nl",
-            "pl"
-          ],
-          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/322275f7-055a-471c-8ba9-fbc0dac6aa28/concepts/f5ccc7de-f92a-4970-9273-68ec7c8b7556?language=de",
-          "skos:prefLabel": "Markt & Fest",
-          "skos:inScheme": {
-            "@id": "322275f7-055a-471c-8ba9-fbc0dac6aa28",
-            "@type": "skos:ConceptScheme"
-          },
-          "skos:topConceptOf": {
-            "@id": "322275f7-055a-471c-8ba9-fbc0dac6aa28",
-            "@type": "skos:ConceptScheme"
-          },
-          "dct:created": "2024-04-02T14:23:47.433+02:00",
-          "dct:modified": "2025-08-28T08:30:34.401+02:00"
-        },
-        {
-          "@id": "980c4e69-4ae4-4c14-9782-b0bb52f80c6e",
-          "@type": "skos:Concept",
-          "dc:multilingual": true,
-          "dc:translation": [
-            "de",
-            "en",
-            "nl",
-            "pl"
-          ],
-          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/322275f7-055a-471c-8ba9-fbc0dac6aa28/concepts/980c4e69-4ae4-4c14-9782-b0bb52f80c6e?language=de",
-          "skos:prefLabel": "Outdoor-Aktivität",
-          "skos:inScheme": {
-            "@id": "322275f7-055a-471c-8ba9-fbc0dac6aa28",
-            "@type": "skos:ConceptScheme"
-          },
-          "skos:topConceptOf": {
-            "@id": "322275f7-055a-471c-8ba9-fbc0dac6aa28",
-            "@type": "skos:ConceptScheme"
-          },
-          "dct:created": "2024-04-02T14:23:47.433+02:00",
-          "dct:modified": "2025-12-30T14:25:30.728+01:00"
-        },
-        {
-          "@id": "7f52ce84-9303-4612-a087-7a8fdce75a97",
-          "@type": "skos:Concept",
-          "dc:multilingual": true,
-          "dc:translation": [
-            "de",
-            "en",
-            "nl",
-            "pl"
-          ],
-          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/edc98a9a-2112-428e-802e-a43a5f115bfb/concepts/7f52ce84-9303-4612-a087-7a8fdce75a97?language=de",
-          "skos:prefLabel": "Forstamt Neustrelitz",
-          "skos:inScheme": {
-            "@id": "edc98a9a-2112-428e-802e-a43a5f115bfb",
-            "@type": "skos:ConceptScheme"
-          },
-          "skos:topConceptOf": {
-            "@id": "edc98a9a-2112-428e-802e-a43a5f115bfb",
-            "@type": "skos:ConceptScheme"
-          },
-          "dct:created": "2026-11-11T05:32:31.807+01:00",
-          "dct:modified": "2026-11-11T05:32:36.725+01:00"
-        },
-        {
-          "@id": "ab90ae24-d5e8-4b11-af04-a16aef7b31ca",
-          "@type": "skos:Concept",
-          "dc:multilingual": true,
-          "dc:translation": [
-            "de",
-            "en",
-            "nl",
-            "pl"
-          ],
-          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/2cda2f62-116b-42a3-8bde-f228865d5b26/concepts/ab90ae24-d5e8-4b11-af04-a16aef7b31ca?language=de",
-          "skos:prefLabel": "TMV",
-          "skos:inScheme": {
-            "@id": "2cda2f62-116b-42a3-8bde-f228865d5b26",
-            "@type": "skos:ConceptScheme"
-          },
-          "skos:topConceptOf": {
-            "@id": "2cda2f62-116b-42a3-8bde-f228865d5b26",
-            "@type": "skos:ConceptScheme"
-          },
-          "dct:created": "2024-04-02T14:23:47.433+02:00",
-          "dct:modified": "2025-04-30T13:14:23.586+02:00"
-        },
-        {
-          "@id": "ea4ff6dc-6a35-4c6f-ad4f-1e90a0cf29d4",
-          "@type": "skos:Concept",
-          "dc:multilingual": true,
-          "dc:translation": [
-            "de"
-          ],
-          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/fcd1c0ed-8c0c-46b9-82ed-06aefd6e5150/concepts/ea4ff6dc-6a35-4c6f-ad4f-1e90a0cf29d4?language=de",
-          "skos:prefLabel": "Tollensebecken",
-          "skos:inScheme": {
-            "@id": "fcd1c0ed-8c0c-46b9-82ed-06aefd6e5150",
-            "@type": "skos:ConceptScheme"
-          },
-          "skos:topConceptOf": {
-            "@id": "fcd1c0ed-8c0c-46b9-82ed-06aefd6e5150",
-            "@type": "skos:ConceptScheme"
-          },
-          "dct:created": "2024-09-27T10:34:04.732+02:00",
-          "dct:modified": "2024-09-27T10:34:04.740+02:00"
-        },
-        {
-          "@id": "fc51ff85-0507-49f8-8e33-d5e94e91bbd9",
-          "@type": "skos:Concept",
-          "dc:multilingual": true,
-          "dc:translation": [
-            "de"
-          ],
-          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/9dcc482a-a568-4cf7-96bb-9e7b7b836fa5/concepts/fc51ff85-0507-49f8-8e33-d5e94e91bbd9?language=de",
-          "skos:prefLabel": "Meckl. Schweiz u. Seenplatte",
-          "skos:inScheme": {
-            "@id": "9dcc482a-a568-4cf7-96bb-9e7b7b836fa5",
-            "@type": "skos:ConceptScheme"
-          },
-          "skos:topConceptOf": {
-            "@id": "9dcc482a-a568-4cf7-96bb-9e7b7b836fa5",
-            "@type": "skos:ConceptScheme"
-          },
-          "dct:created": "2025-03-25T13:36:42.538+01:00",
-          "dct:modified": "2025-03-25T13:36:42.669+01:00"
-        },
-        {
-          "@id": "1940f6a2-8bff-41b3-a7cc-7b66efdae2b4",
-          "@type": "skos:Concept",
-          "dc:multilingual": true,
-          "dc:translation": [
-            "de"
-          ],
-          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/f4c0b443-01cb-4d72-9199-5741348f771d/concepts/1940f6a2-8bff-41b3-a7cc-7b66efdae2b4?language=de",
-          "skos:prefLabel": "Veranstaltungen",
-          "url": "",
-          "skos:inScheme": {
-            "@id": "f4c0b443-01cb-4d72-9199-5741348f771d",
-            "@type": "skos:ConceptScheme"
-          },
-          "skos:topConceptOf": {
-            "@id": "f4c0b443-01cb-4d72-9199-5741348f771d",
-            "@type": "skos:ConceptScheme"
-          },
-          "dct:created": "2024-07-11T10:35:12.987+02:00",
-          "dct:modified": "2024-07-11T10:36:06.960+02:00"
-        },
-        {
-          "@id": "62fc3581-4a47-476b-a518-5903cf512728",
-          "@type": "skos:Concept",
-          "dc:multilingual": true,
-          "dc:translation": [
-            "de"
-          ],
-          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/7fca767c-889c-443c-92bc-c727043a45c6/concepts/62fc3581-4a47-476b-a518-5903cf512728?language=de",
-          "skos:prefLabel": "Aktiv & Gesund",
-          "url": "",
-          "skos:inScheme": {
-            "@id": "7fca767c-889c-443c-92bc-c727043a45c6",
-            "@type": "skos:ConceptScheme"
-          },
-          "skos:topConceptOf": {
-            "@id": "7fca767c-889c-443c-92bc-c727043a45c6",
-            "@type": "skos:ConceptScheme"
-          },
-          "dct:created": "2025-02-13T11:20:45.311+01:00",
-          "dct:modified": "2025-02-13T11:23:17.965+01:00"
-        },
-        {
-          "@id": "7051b962-2211-4deb-ab11-80cc9eb1a168",
-          "@type": "skos:Concept",
-          "dc:multilingual": true,
-          "dc:translation": [
-            "de"
-          ],
-          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/7fca767c-889c-443c-92bc-c727043a45c6/concepts/7051b962-2211-4deb-ab11-80cc9eb1a168?language=de",
-          "skos:prefLabel": "Kultur & Genuss",
-          "url": "",
-          "skos:inScheme": {
-            "@id": "7fca767c-889c-443c-92bc-c727043a45c6",
-            "@type": "skos:ConceptScheme"
-          },
-          "skos:topConceptOf": {
-            "@id": "7fca767c-889c-443c-92bc-c727043a45c6",
-            "@type": "skos:ConceptScheme"
-          },
-          "dct:created": "2025-02-13T11:23:10.526+01:00",
-          "dct:modified": "2025-02-13T11:30:23.849+01:00"
-        },
-        {
-          "@id": "a5042f57-4b35-41c2-99a8-703fc21de9e8",
-          "@type": "skos:Concept",
-          "dc:multilingual": true,
-          "dc:translation": [
-            "de"
-          ],
-          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/7fca767c-889c-443c-92bc-c727043a45c6/concepts/a5042f57-4b35-41c2-99a8-703fc21de9e8?language=de",
-          "skos:prefLabel": "Natur",
-          "url": "",
-          "skos:inScheme": {
-            "@id": "7fca767c-889c-443c-92bc-c727043a45c6",
-            "@type": "skos:ConceptScheme"
-          },
-          "skos:topConceptOf": {
-            "@id": "7fca767c-889c-443c-92bc-c727043a45c6",
-            "@type": "skos:ConceptScheme"
-          },
-          "dct:created": "2025-02-13T11:24:09.772+01:00",
-          "dct:modified": "2025-02-13T11:27:19.672+01:00"
-        },
-        {
-          "@id": "95ffcbeb-0c6f-40e0-857c-3ce15f1d4b0f",
-          "@type": "skos:Concept",
-          "dc:multilingual": true,
-          "dc:translation": [
-            "de"
-          ],
-          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/7f9e6a09-176e-4dc2-8976-44e9b538ecb1/concepts/95ffcbeb-0c6f-40e0-857c-3ce15f1d4b0f?language=de",
-          "skos:prefLabel": "Kulinarik",
-          "url": "",
-          "skos:inScheme": {
-            "@id": "7f9e6a09-176e-4dc2-8976-44e9b538ecb1",
-            "@type": "skos:ConceptScheme"
-          },
-          "skos:topConceptOf": {
-            "@id": "7f9e6a09-176e-4dc2-8976-44e9b538ecb1",
-            "@type": "skos:ConceptScheme"
-          },
-          "dct:created": "2025-05-15T16:09:09.298+02:00",
-          "dct:modified": "2025-05-15T16:21:18.427+02:00"
-        },
-        {
-          "@id": "d685b766-784f-4445-9881-1bf8377ff278",
-          "@type": "skos:Concept",
-          "dc:multilingual": true,
-          "dc:translation": [
-            "de"
-          ],
-          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/7f9e6a09-176e-4dc2-8976-44e9b538ecb1/concepts/d685b766-784f-4445-9881-1bf8377ff278?language=de",
-          "skos:prefLabel": "Natur",
-          "url": "",
-          "skos:inScheme": {
-            "@id": "7f9e6a09-176e-4dc2-8976-44e9b538ecb1",
-            "@type": "skos:ConceptScheme"
-          },
-          "skos:topConceptOf": {
-            "@id": "7f9e6a09-176e-4dc2-8976-44e9b538ecb1",
-            "@type": "skos:ConceptScheme"
-          },
-          "dct:created": "2025-05-15T16:09:24.574+02:00",
-          "dct:modified": "2025-05-15T16:22:19.740+02:00"
-        },
-        {
-          "@id": "9efca376-b157-4aa8-8d89-4c7af187cdb4",
-          "@type": "skos:Concept",
-          "dc:multilingual": true,
-          "dc:translation": [
-            "de"
-          ],
-          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/7f9e6a09-176e-4dc2-8976-44e9b538ecb1/concepts/9efca376-b157-4aa8-8d89-4c7af187cdb4?language=de",
-          "skos:prefLabel": "Markt & Fest",
-          "url": "",
-          "skos:inScheme": {
-            "@id": "7f9e6a09-176e-4dc2-8976-44e9b538ecb1",
-            "@type": "skos:ConceptScheme"
-          },
-          "skos:topConceptOf": {
-            "@id": "7f9e6a09-176e-4dc2-8976-44e9b538ecb1",
-            "@type": "skos:ConceptScheme"
-          },
-          "dct:created": "2025-05-15T16:09:38.538+02:00",
-          "dct:modified": "2025-05-15T16:22:20.574+02:00"
-        },
-        {
-          "@id": "9739c065-507d-4faa-8049-f35e344ab082",
-          "@type": "skos:Concept",
-          "dc:multilingual": true,
-          "dc:translation": [
-            "de"
-          ],
-          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/7f9e6a09-176e-4dc2-8976-44e9b538ecb1/concepts/9739c065-507d-4faa-8049-f35e344ab082?language=de",
-          "skos:prefLabel": "Outdoor-Aktivität",
-          "url": "",
-          "skos:inScheme": {
-            "@id": "7f9e6a09-176e-4dc2-8976-44e9b538ecb1",
-            "@type": "skos:ConceptScheme"
-          },
-          "skos:topConceptOf": {
-            "@id": "7f9e6a09-176e-4dc2-8976-44e9b538ecb1",
-            "@type": "skos:ConceptScheme"
-          },
-          "dct:created": "2025-05-15T16:11:38.123+02:00",
-          "dct:modified": "2025-05-15T16:24:24.841+02:00"
-        }
-      ],
-      "name": "Weihnachtsbaumverkauf an der Revierförsterei Carlshof",
-      "startDate": "2026-12-12T08:00:00.000+01:00",
-      "endDate": "2026-12-22T23:00:00.000+01:00",
-      "description": "Das Forstamt Neustrelitz lädt an den beiden Samstagen 12. und 19. Dezember 2026 jeweils von 8:00 bis 15:00 Uhr zum Weihnachtsbaumverkauf und Verkauf von Wild- und Fischprodukten ein. Suchen Sie sich Ihren perfekten Baum aus - auch zum selbst schlagen - und kommen Sie bei Glühwein und leckeren Speisen richtig in Weihnachtsstimmung. Verkauf von Weihnachtsbäumen auch Werktags von 8:00 bis 15:00 Uhr. Sonntags findet kein Verkauf statt!",
-      "dc:additionalInformation": [
-        {
-          "@id": "be4a2d20-a955-4a9a-b9d7-1b71d035a8b3",
-          "@type": [
-            "CreativeWork",
-            "dcls:Ergänzende Information"
-          ],
-          "dc:multilingual": false,
-          "dc:translation": [
-            "de"
-          ],
-          "dc:classification": [
-            {
-              "@id": "e5d04d79-7bb1-430a-b91a-548de676cbd7",
-              "@type": "skos:Concept"
-            },
-            {
-              "@id": "23895df1-85cf-4b59-b9d1-d58b18c052e3",
-              "@type": "skos:Concept"
-            }
-          ],
-          "name": "Kurzbeschreibung",
-          "description": "Das Forstamt Neustrelitz lädt an den beiden Samstagen 12. und 19. Dezember 2026 jeweils von 8:00 bis 15:00 Uhr zum Weihnachtsbaumverkauf und Verkauf von Wild- und Fischprodukten ein. Suchen Sie sich Ihren perfekten Baum aus - auch zum selbst schlagen - und kommen Sie bei Glühwein und leckeren Speisen richtig in Weihnachtsstimmung. Verkauf von Weihnachtsbäumen auch Werktags von 8:00 bis 15:00 Uhr. Sonntags findet kein Verkauf statt!"
-        },
-        {
-          "@id": "c2b92486-fa44-44a5-8dbf-78884cdbe248",
-          "@type": [
-            "CreativeWork",
-            "dcls:Ergänzende Information"
-          ],
-          "dc:multilingual": false,
-          "dc:translation": [
-            "de"
-          ],
-          "dc:classification": [
-            {
-              "@id": "af994d92-c335-4b84-8818-ec0f15e3a172",
-              "@type": "skos:Concept"
-            },
-            {
-              "@id": "274bc644-3969-4d31-bdb0-5ae86e707376",
-              "@type": "skos:Concept"
-            }
-          ],
-          "name": "Detailbeschreibung",
-          "description": "<p>Das Forstamt Neustrelitz lädt an den beiden Samstagen 12. und 19. Dezember 2026 jeweils von 8:00 bis 15:00 Uhr zum Weihnachtsbaumverkauf und Verkauf von Wild- und Fischprodukten ein. Suchen Sie sich Ihren perfekten Baum aus - auch zum selbst schlagen - und kommen Sie bei Glühwein und leckeren Speisen richtig in Weihnachtsstimmung. Verkauf von Weihnachtsbäumen i<strong>m Zeiraum 12. bis 22.12.26</strong> auch Werktags von 8:00 bis 15:00 Uhr. Sonntags findet kein Verkauf statt!</p>"
-        },
-        {
-          "@id": "444ff5c8-5fca-4beb-b28a-12fcbc4c7b8e",
-          "@type": [
-            "CreativeWork",
-            "dcls:Ergänzende Information"
-          ],
-          "dc:multilingual": false,
-          "dc:translation": [
-            "en"
-          ]
-        },
-        {
-          "@id": "3d537737-67bd-403b-87c2-92181b4450e8",
-          "@type": [
-            "CreativeWork",
-            "dcls:Ergänzende Information"
-          ],
-          "dc:multilingual": false,
-          "dc:translation": [
-            "en"
-          ]
-        },
-        {
-          "@id": "e058d849-fc4b-4c0b-8c5d-8cfe68cd0f77",
-          "@type": [
-            "CreativeWork",
-            "dcls:Ergänzende Information"
-          ],
-          "dc:multilingual": false,
-          "dc:translation": [
-            "pl"
-          ]
-        },
-        {
-          "@id": "2b590622-f704-4327-ba5f-e3820348698b",
-          "@type": [
-            "CreativeWork",
-            "dcls:Ergänzende Information"
-          ],
-          "dc:multilingual": false,
-          "dc:translation": [
-            "pl"
-          ]
-        },
-        {
-          "@id": "554e36ca-b6a4-4b8a-a065-9f3b250053f1",
-          "@type": [
-            "CreativeWork",
-            "dcls:Ergänzende Information"
-          ],
-          "dc:multilingual": false,
-          "dc:translation": [
-            "nl"
-          ]
-        },
-        {
-          "@id": "62792e21-13ba-437d-b6ff-676043d3d049",
-          "@type": [
-            "CreativeWork",
-            "dcls:Ergänzende Information"
-          ],
-          "dc:multilingual": false,
-          "dc:translation": [
-            "nl"
-          ]
-        }
-      ],
-      "location": [
-        {
-          "@id": "8b06e51a-744d-4326-95b2-d0712bfefa28",
-          "@type": [
-            "Place",
-            "Organization",
-            "LocalBusiness",
-            "dcls:LocalBusiness"
-          ],
-          "dc:multilingual": true,
-          "dc:translation": [
-            "de",
-            "en",
-            "pl",
-            "nl"
-          ],
-          "dc:classification": [
-            {
-              "@id": "485a1c62-2a60-401c-a94b-ba3927938bec",
-              "@type": "skos:Concept"
-            },
-            {
-              "@id": "7f52ce84-9303-4612-a087-7a8fdce75a97",
-              "@type": "skos:Concept"
-            },
-            {
-              "@id": "f3867e41-e526-4dfa-a105-e04f61f87404",
-              "@type": "skos:Concept"
-            },
-            {
-              "@id": "ea4ff6dc-6a35-4c6f-ad4f-1e90a0cf29d4",
-              "@type": "skos:Concept"
-            },
-            {
-              "@id": "fc51ff85-0507-49f8-8e33-d5e94e91bbd9",
-              "@type": "skos:Concept"
-            },
-            {
-              "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
-              "@type": "skos:Concept"
-            }
-          ],
-          "name": "Revierförsterei Carlshof",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Carlshof 1",
-            "postalCode": "17237",
-            "addressLocality": "Blumenholz",
-            "@id": "8b06e51a-744d-4326-95b2-583cb3fa63b7",
-            "telephone": "+49 3981 421060",
-            "url": "https://www.wald-mv.de"
-          },
-          "geo": {
-            "longitude": 13.08666,
-            "@id": "8b06e51a-744d-4326-95b2-3cb05f1d1a04",
-            "@type": "GeoCoordinates",
-            "latitude": 53.40734
-          },
-          "dc:slug": "weihnachtsbaumverkauf-an-der-revierfoersterei-carlshof",
-          "dc:contentScore": [
-            {
-              "@type": "PropertyValue",
-              "identifier": "internalContentScore",
-              "name": "Interner Content Score",
-              "@id": "8b06e51a-744d-4326-95b2-e3a938150711",
-              "value": 61.0,
-              "minValue": 0,
-              "maxValue": 100
-            }
-          ]
-        }
-      ],
-      "eventSchedule": [
-        {
-          "@id": "c66e0d44-882e-4295-819e-1db4fa7709be",
-          "@type": "Schedule",
-          "@context": "https://schema.org/",
-          "inLanguage": "de",
-          "startDate": "2026-12-12",
-          "endDate": "2026-12-12",
-          "startTime": "08:00",
-          "endTime": "23:00",
-          "duration": "PT15H",
-          "scheduleTimezone": "Europe/Vienna"
-        },
-        {
-          "@id": "f4963735-eedc-4af2-b772-4ae44549f584",
-          "@type": "Schedule",
-          "@context": "https://schema.org/",
-          "inLanguage": "de",
-          "startDate": "2026-12-14",
-          "endDate": "2026-12-14",
-          "startTime": "08:00",
-          "endTime": "23:00",
-          "duration": "PT15H",
-          "scheduleTimezone": "Europe/Vienna"
-        },
-        {
-          "@id": "cfd346bb-ddab-4eae-ba7e-df72faece9d2",
-          "@type": "Schedule",
-          "@context": "https://schema.org/",
-          "inLanguage": "de",
-          "startDate": "2026-12-15",
-          "endDate": "2026-12-15",
-          "startTime": "08:00",
-          "endTime": "23:00",
-          "duration": "PT15H",
-          "scheduleTimezone": "Europe/Vienna"
-        },
-        {
-          "@id": "289a651c-0d83-4533-82e2-e1026bfaaf6c",
-          "@type": "Schedule",
-          "@context": "https://schema.org/",
-          "inLanguage": "de",
-          "startDate": "2026-12-16",
-          "endDate": "2026-12-16",
-          "startTime": "08:00",
-          "endTime": "23:00",
-          "duration": "PT15H",
-          "scheduleTimezone": "Europe/Vienna"
-        },
-        {
-          "@id": "64ac3d88-1fdb-44f5-82b1-5e5c8c23cadd",
-          "@type": "Schedule",
-          "@context": "https://schema.org/",
-          "inLanguage": "de",
-          "startDate": "2026-12-17",
-          "endDate": "2026-12-17",
-          "startTime": "08:00",
-          "endTime": "23:00",
-          "duration": "PT15H",
-          "scheduleTimezone": "Europe/Vienna"
-        },
-        {
-          "@id": "32b008fc-4ef3-47eb-9033-dd4e2d18fe8b",
-          "@type": "Schedule",
-          "@context": "https://schema.org/",
-          "inLanguage": "de",
-          "startDate": "2026-12-18",
-          "endDate": "2026-12-18",
-          "startTime": "08:00",
-          "endTime": "23:00",
-          "duration": "PT15H",
-          "scheduleTimezone": "Europe/Vienna"
-        },
-        {
-          "@id": "0bd91ec3-cd8b-4d55-8759-5e46540bff1e",
-          "@type": "Schedule",
-          "@context": "https://schema.org/",
-          "inLanguage": "de",
-          "startDate": "2026-12-19",
-          "endDate": "2026-12-19",
-          "startTime": "08:00",
-          "endTime": "23:00",
-          "duration": "PT15H",
-          "scheduleTimezone": "Europe/Vienna"
-        },
-        {
-          "@id": "1e7573c0-0ac8-4466-83a8-b3b814ea7beb",
-          "@type": "Schedule",
-          "@context": "https://schema.org/",
-          "inLanguage": "de",
-          "startDate": "2026-12-21",
-          "endDate": "2026-12-21",
-          "startTime": "08:00",
-          "endTime": "23:00",
-          "duration": "PT15H",
-          "scheduleTimezone": "Europe/Vienna"
-        },
-        {
-          "@id": "f060981c-5b45-4807-ae80-77d6c60452e8",
-          "@type": "Schedule",
-          "@context": "https://schema.org/",
-          "inLanguage": "de",
-          "startDate": "2026-12-22",
-          "endDate": "2026-12-22",
-          "startTime": "08:00",
-          "endTime": "23:00",
-          "duration": "PT15H",
-          "scheduleTimezone": "Europe/Vienna"
-        }
-      ],
-      "organizer": [
-        {
-          "@id": "75bb5a95-1adc-487d-a615-36525e54203c",
-          "@type": [
-            "Place",
-            "Organization",
-            "LocalBusiness",
-            "dcls:LocalBusiness"
-          ]
-        }
-      ],
-      "dc:slug": "weihnachtsbaumverkauf-an-der-revierfoersterei-carlshof-2",
-      "dc:contentScore": [
-        {
-          "@type": "PropertyValue",
-          "identifier": "internalContentScore",
-          "name": "Interner Content Score",
-          "@id": "51ee7fc6-2877-49a7-8ce8-e33760c3753d",
-          "value": 60.0,
-          "minValue": 0,
-          "maxValue": 100
-        }
-      ],
-      "imxContentScore": 52.5,
-      "identifier": [
-        {
-          "@type": "PropertyValue",
-          "propertyID": "imx_tmv",
-          "value": "Event - 181963",
-          "valueReference": "import"
-        }
-      ],
-      "dc:slugifiedName": "weihnachtsbaumverkauf-an-der-revierfoersterei-carlshof"
-    },
-    {
       "@id": "ce984eb0-ab61-4323-8f4f-440e43fc6363",
       "@type": [
         "Event",
@@ -1984,7 +1245,7 @@
       "dc:entityUrl": "https://contenthub.tmv.de/api/v4/things/909c14aa-91b8-4b83-9ecb-f9cffa60eb4d?language=de",
       "dct:modified": "2026-11-22T03:27:53.119+01:00",
       "dct:created": "2026-10-20T14:32:28.532+02:00",
-      "dc:touched": "2026-12-20T01:31:20.042+01:00",
+      "dc:touched": "2026-12-20T14:26:04.779+01:00",
       "dc:multilingual": true,
       "dc:translation": [
         "de",
@@ -2560,6 +1821,372 @@
       "dc:slugifiedName": "waldarbeitermeisterschaft-2027"
     },
     {
+      "@id": "9f800a0a-3756-4768-8c24-a84908eb6ed1",
+      "@type": [
+        "CreativeWork",
+        "MediaObject",
+        "ImageObject",
+        "dcls:Bild"
+      ],
+      "dc:multilingual": true,
+      "dc:translation": [
+        "de",
+        "en",
+        "pl",
+        "nl"
+      ],
+      "dc:classification": [
+        {
+          "@id": "ca29fabd-20f2-4795-b2db-f608a1ad8d99",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "6a49109c-8f4a-4c6b-9a2f-59f3b75db9ae",
+          "@type": "skos:Concept"
+        }
+      ],
+      "name": "Motorsägenkurs",
+      "contentUrl": "https://contenthub.tmv.de/asset/9f800a0a-3756-4768-8c24-a84908eb6ed1/n1ocza8mnWlAkSEe4DUyIaXQK3lw3XporycJFCISCLk/1795527390/default/motorsaegenkurs.jpg",
+      "thumbnailUrl": "https://contenthub.tmv.de/asset/9f800a0a-3756-4768-8c24-a84908eb6ed1/bAF959FOUc-czPFpFoGpNCtmlqzjVbAFlqN8UFzDc8c/1795527390/thumb/motorsaegenkurs",
+      "sameAs": "https://imxplatform-cust-tmv.s3.de-west-1.psmanaged.com/media/TMV/teaser-motorsaegenkurse-small_2.jpg",
+      "width": {
+        "@type": "QuantitativeValue",
+        "identifier": "width",
+        "name": "Breite",
+        "unitCode": "E37",
+        "unitText": "pixel",
+        "@id": "9f800a0a-3756-4768-8c24-42e72e4d95f1",
+        "value": 714.0
+      },
+      "height": {
+        "@type": "QuantitativeValue",
+        "identifier": "height",
+        "name": "Höhe",
+        "unitCode": "E37",
+        "unitText": "pixel",
+        "@id": "9f800a0a-3756-4768-8c24-1c7ceaccbb0c",
+        "value": 1000.0
+      },
+      "contentSize": 171160.0,
+      "fileFormat": "image/jpeg",
+      "uploadDate": "2026-11-10",
+      "author": [
+        {
+          "@id": "a21bc459-5112-48ed-ad77-ee92b753507c",
+          "@type": [
+            "Organization",
+            "dcls:Organization"
+          ]
+        }
+      ],
+      "copyrightHolder": [
+        {
+          "@id": "a21bc459-5112-48ed-ad77-ee92b753507c",
+          "@type": [
+            "Organization",
+            "dcls:Organization"
+          ]
+        }
+      ],
+      "mandatoryLicense": false,
+      "dc:webUrl": "https://contenthub.tmv.de/asset/9f800a0a-3756-4768-8c24-a84908eb6ed1/JTaPLONuawhu5scTYkVNZOum-5SaX0MhPfnqB-WoT3k/1795527390/web/motorsaegenkurs",
+      "copyrightNotice": "(c) LFoA M-V / LFoA M-V",
+      "dc:slug": "motorsaegenkurs",
+      "dc:contentScore": [
+        {
+          "@type": "PropertyValue",
+          "identifier": "internalContentScore",
+          "name": "Interner Content Score",
+          "@id": "9f800a0a-3756-4768-8c24-9b911b0093e8",
+          "value": 67.0,
+          "minValue": 0,
+          "maxValue": 100
+        }
+      ]
+    },
+    {
+      "@id": "4e7b9354-686f-4af7-8d86-d59b5cbd64f3",
+      "@type": [
+        "Place",
+        "Organization",
+        "LocalBusiness",
+        "dcls:LocalBusiness"
+      ],
+      "dc:multilingual": true,
+      "dc:translation": [
+        "de",
+        "en",
+        "pl",
+        "nl"
+      ],
+      "dc:classification": [
+        {
+          "@id": "8c1b67f4-df8c-409d-9e09-c05586d8c20d",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "9dd022ef-1b26-4483-ab6f-ad5fca3e757d",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "46b37871-6e89-40a5-a011-61ff1d1cd58e",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "d86c31b2-41de-4cbf-a6ba-50719d00f62f",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "27e4ab2a-79ad-4d62-9d24-bfaea4cbe3e8",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
+          "@type": "skos:Concept"
+        }
+      ],
+      "name": "Weihnachtsbaumplantage Everstorf",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Hufe",
+        "postalCode": "23936",
+        "addressLocality": "Everstorf",
+        "@id": "4e7b9354-686f-4af7-8d86-5dd6c4b9fd6c"
+      },
+      "geo": {
+        "longitude": 11.25677,
+        "@id": "4e7b9354-686f-4af7-8d86-395a285e84df",
+        "@type": "GeoCoordinates",
+        "latitude": 53.88045
+      },
+      "dc:slug": "weihnachtsbaumplantage-everstorf",
+      "dc:contentScore": [
+        {
+          "@type": "PropertyValue",
+          "identifier": "internalContentScore",
+          "name": "Interner Content Score",
+          "@id": "4e7b9354-686f-4af7-8d86-e6434f5699ca",
+          "value": 61.0,
+          "minValue": 0,
+          "maxValue": 100
+        }
+      ]
+    },
+    {
+      "@id": "6c6c70d5-6372-49b6-8b62-60c66cdb7fbf",
+      "@type": [
+        "CreativeWork",
+        "MediaObject",
+        "ImageObject",
+        "dcls:Bild"
+      ],
+      "dc:multilingual": true,
+      "dc:translation": [
+        "de",
+        "en",
+        "pl",
+        "nl"
+      ],
+      "dc:classification": [
+        {
+          "@id": "ca29fabd-20f2-4795-b2db-f608a1ad8d99",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "8d03d556-19bb-4089-ac24-e5942d7b9d6a",
+          "@type": "skos:Concept"
+        }
+      ],
+      "name": "Waldarbeitermeisterschaft",
+      "contentUrl": "https://contenthub.tmv.de/asset/6c6c70d5-6372-49b6-8b62-60c66cdb7fbf/AC1Yo6J5cPTKNnaZt6-rgGUqLLJCN6PRyonHVNOv174/1796045629/default/waldarbeitermeisterschaft.jpg",
+      "thumbnailUrl": "https://contenthub.tmv.de/asset/6c6c70d5-6372-49b6-8b62-60c66cdb7fbf/aXKA0uKwXfTENlejbgAczmor8GT7yaPRd8f9w2lfjVo/1796045629/thumb/waldarbeitermeisterschaft",
+      "sameAs": "https://imxplatform-cust-tmv.s3.de-west-1.psmanaged.com/media/TMV/nl.jpg",
+      "width": {
+        "@type": "QuantitativeValue",
+        "identifier": "width",
+        "name": "Breite",
+        "unitCode": "E37",
+        "unitText": "pixel",
+        "@id": "6c6c70d5-6372-49b6-8b62-8a684a7d849f",
+        "value": 2000.0
+      },
+      "height": {
+        "@type": "QuantitativeValue",
+        "identifier": "height",
+        "name": "Höhe",
+        "unitCode": "E37",
+        "unitText": "pixel",
+        "@id": "6c6c70d5-6372-49b6-8b62-d4f38efcaa62",
+        "value": 2500.0
+      },
+      "contentSize": 589049.0,
+      "fileFormat": "image/jpeg",
+      "uploadDate": "2026-10-20",
+      "copyrightHolder": [
+        {
+          "@id": "6b35e427-0db7-4225-aea7-10c7f19a2ee0",
+          "@type": [
+            "Organization",
+            "dcls:Organization"
+          ]
+        }
+      ],
+      "mandatoryLicense": false,
+      "dc:webUrl": "https://contenthub.tmv.de/asset/6c6c70d5-6372-49b6-8b62-60c66cdb7fbf/yAnh3FUjf-27lIEZz4UWslfwEy9xKSSBSa4OJ44XM3w/1796045629/web/waldarbeitermeisterschaft",
+      "copyrightNotice": "(c) Landesfors MV",
+      "dc:slug": "waldarbeitermeisterschaft",
+      "dc:contentScore": [
+        {
+          "@type": "PropertyValue",
+          "identifier": "internalContentScore",
+          "name": "Interner Content Score",
+          "@id": "6c6c70d5-6372-49b6-8b62-531e7f308286",
+          "value": 67.0,
+          "minValue": 0,
+          "maxValue": 100
+        }
+      ]
+    },
+    {
+      "@id": "b33547f2-7051-4457-bfab-ddac001ad394",
+      "@type": [
+        "Place",
+        "Organization",
+        "LocalBusiness",
+        "dcls:LocalBusiness"
+      ],
+      "dc:multilingual": true,
+      "dc:translation": [
+        "de",
+        "en",
+        "pl",
+        "nl"
+      ],
+      "dc:classification": [
+        {
+          "@id": "2b3bb10e-e831-4cbf-b209-2e6383a837cd",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "8d03d556-19bb-4089-ac24-e5942d7b9d6a",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "88c4151d-4c89-46d3-bb7c-3ea08c300dca",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "fc51ff85-0507-49f8-8e33-d5e94e91bbd9",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
+          "@type": "skos:Concept"
+        }
+      ],
+      "name": "MeLa - Landwirtschaftsausstellung in Mühlengeez",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Leute-Wiese 10",
+        "postalCode": "18276",
+        "addressLocality": "Mühlengeez",
+        "@id": "b33547f2-7051-4457-bfab-55e1981e4a0b"
+      },
+      "geo": {
+        "longitude": 12.05056,
+        "@id": "b33547f2-7051-4457-bfab-316d74f933b8",
+        "@type": "GeoCoordinates",
+        "latitude": 53.76862
+      },
+      "dc:slug": "mela-landwirtschaftsausstellung-in-muehlengeez",
+      "dc:contentScore": [
+        {
+          "@type": "PropertyValue",
+          "identifier": "internalContentScore",
+          "name": "Interner Content Score",
+          "@id": "b33547f2-7051-4457-bfab-ee7413f12ead",
+          "value": 61.0,
+          "minValue": 0,
+          "maxValue": 100
+        }
+      ]
+    },
+    {
+      "@id": "6b7ef75b-dd8a-4f20-a9f0-a05e48c75532",
+      "@type": [
+        "Place",
+        "Organization",
+        "LocalBusiness",
+        "dcls:LocalBusiness"
+      ],
+      "dc:multilingual": true,
+      "dc:translation": [
+        "de",
+        "en",
+        "pl",
+        "nl"
+      ],
+      "dc:classification": [
+        {
+          "@id": "275963d5-85f9-4ca8-b937-fb0b7beecc29",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "6a49109c-8f4a-4c6b-9a2f-59f3b75db9ae",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "46b37871-6e89-40a5-a011-61ff1d1cd58e",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "37f61522-9045-414f-a67d-44d87c714937",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "d86c31b2-41de-4cbf-a6ba-50719d00f62f",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "27e4ab2a-79ad-4d62-9d24-bfaea4cbe3e8",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
+          "@type": "skos:Concept"
+        }
+      ],
+      "name": "Forstamt Billenhagen",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Billenhagen 3",
+        "postalCode": "18182",
+        "addressLocality": "Blankenhagen",
+        "@id": "6b7ef75b-dd8a-4f20-a9f0-2813d0c3ccad",
+        "telephone": "+49 38224447810",
+        "email": "billenhagen@lfoa-mv.de",
+        "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/billenhagen/"
+      },
+      "geo": {
+        "longitude": 12.3584,
+        "@id": "6b7ef75b-dd8a-4f20-a9f0-4c9f3c24b51e",
+        "@type": "GeoCoordinates",
+        "latitude": 54.12363
+      },
+      "dc:slug": "landesforstanstalt-m-v-forstamt-billenhagen",
+      "dc:contentScore": [
+        {
+          "@type": "PropertyValue",
+          "identifier": "internalContentScore",
+          "name": "Interner Content Score",
+          "@id": "6b7ef75b-dd8a-4f20-a9f0-93865b2ca80b",
+          "value": 61.0,
+          "minValue": 0,
+          "maxValue": 100
+        }
+      ]
+    },
+    {
       "@id": "824386f2-a4f4-4fe1-b765-54fdee0ed4af",
       "@type": [
         "Place",
@@ -2671,513 +2298,10 @@
           "maxValue": 100
         }
       ]
-    },
-    {
-      "@id": "6c6c70d5-6372-49b6-8b62-60c66cdb7fbf",
-      "@type": [
-        "CreativeWork",
-        "MediaObject",
-        "ImageObject",
-        "dcls:Bild"
-      ],
-      "dc:multilingual": true,
-      "dc:translation": [
-        "de",
-        "en",
-        "pl",
-        "nl"
-      ],
-      "dc:classification": [
-        {
-          "@id": "ca29fabd-20f2-4795-b2db-f608a1ad8d99",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "8d03d556-19bb-4089-ac24-e5942d7b9d6a",
-          "@type": "skos:Concept"
-        }
-      ],
-      "name": "Waldarbeitermeisterschaft",
-      "contentUrl": "https://contenthub.tmv.de/asset/6c6c70d5-6372-49b6-8b62-60c66cdb7fbf/AC1Yo6J5cPTKNnaZt6-rgGUqLLJCN6PRyonHVNOv174/1796045629/default/waldarbeitermeisterschaft.jpg",
-      "thumbnailUrl": "https://contenthub.tmv.de/asset/6c6c70d5-6372-49b6-8b62-60c66cdb7fbf/aXKA0uKwXfTENlejbgAczmor8GT7yaPRd8f9w2lfjVo/1796045629/thumb/waldarbeitermeisterschaft",
-      "sameAs": "https://imxplatform-cust-tmv.s3.de-west-1.psmanaged.com/media/TMV/nl.jpg",
-      "width": {
-        "@type": "QuantitativeValue",
-        "identifier": "width",
-        "name": "Breite",
-        "unitCode": "E37",
-        "unitText": "pixel",
-        "@id": "6c6c70d5-6372-49b6-8b62-8a684a7d849f",
-        "value": 2000.0
-      },
-      "height": {
-        "@type": "QuantitativeValue",
-        "identifier": "height",
-        "name": "Höhe",
-        "unitCode": "E37",
-        "unitText": "pixel",
-        "@id": "6c6c70d5-6372-49b6-8b62-d4f38efcaa62",
-        "value": 2500.0
-      },
-      "contentSize": 589049.0,
-      "fileFormat": "image/jpeg",
-      "uploadDate": "2026-10-20",
-      "copyrightHolder": [
-        {
-          "@id": "6b35e427-0db7-4225-aea7-10c7f19a2ee0",
-          "@type": [
-            "Organization",
-            "dcls:Organization"
-          ]
-        }
-      ],
-      "mandatoryLicense": false,
-      "dc:webUrl": "https://contenthub.tmv.de/asset/6c6c70d5-6372-49b6-8b62-60c66cdb7fbf/yAnh3FUjf-27lIEZz4UWslfwEy9xKSSBSa4OJ44XM3w/1796045629/web/waldarbeitermeisterschaft",
-      "copyrightNotice": "(c) Landesfors MV",
-      "dc:slug": "waldarbeitermeisterschaft",
-      "dc:contentScore": [
-        {
-          "@type": "PropertyValue",
-          "identifier": "internalContentScore",
-          "name": "Interner Content Score",
-          "@id": "6c6c70d5-6372-49b6-8b62-531e7f308286",
-          "value": 67.0,
-          "minValue": 0,
-          "maxValue": 100
-        }
-      ]
-    },
-    {
-      "@id": "4e7b9354-686f-4af7-8d86-d59b5cbd64f3",
-      "@type": [
-        "Place",
-        "Organization",
-        "LocalBusiness",
-        "dcls:LocalBusiness"
-      ],
-      "dc:multilingual": true,
-      "dc:translation": [
-        "de",
-        "en",
-        "pl",
-        "nl"
-      ],
-      "dc:classification": [
-        {
-          "@id": "8c1b67f4-df8c-409d-9e09-c05586d8c20d",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "9dd022ef-1b26-4483-ab6f-ad5fca3e757d",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "46b37871-6e89-40a5-a011-61ff1d1cd58e",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "d86c31b2-41de-4cbf-a6ba-50719d00f62f",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "27e4ab2a-79ad-4d62-9d24-bfaea4cbe3e8",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
-          "@type": "skos:Concept"
-        }
-      ],
-      "name": "Weihnachtsbaumplantage Everstorf",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Hufe",
-        "postalCode": "23936",
-        "addressLocality": "Everstorf",
-        "@id": "4e7b9354-686f-4af7-8d86-5dd6c4b9fd6c"
-      },
-      "geo": {
-        "longitude": 11.25677,
-        "@id": "4e7b9354-686f-4af7-8d86-395a285e84df",
-        "@type": "GeoCoordinates",
-        "latitude": 53.88045
-      },
-      "dc:slug": "weihnachtsbaumplantage-everstorf",
-      "dc:contentScore": [
-        {
-          "@type": "PropertyValue",
-          "identifier": "internalContentScore",
-          "name": "Interner Content Score",
-          "@id": "4e7b9354-686f-4af7-8d86-e6434f5699ca",
-          "value": 61.0,
-          "minValue": 0,
-          "maxValue": 100
-        }
-      ]
-    },
-    {
-      "@id": "6b7ef75b-dd8a-4f20-a9f0-a05e48c75532",
-      "@type": [
-        "Place",
-        "Organization",
-        "LocalBusiness",
-        "dcls:LocalBusiness"
-      ],
-      "dc:multilingual": true,
-      "dc:translation": [
-        "de",
-        "en",
-        "pl",
-        "nl"
-      ],
-      "dc:classification": [
-        {
-          "@id": "275963d5-85f9-4ca8-b937-fb0b7beecc29",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "6a49109c-8f4a-4c6b-9a2f-59f3b75db9ae",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "46b37871-6e89-40a5-a011-61ff1d1cd58e",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "37f61522-9045-414f-a67d-44d87c714937",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "d86c31b2-41de-4cbf-a6ba-50719d00f62f",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "27e4ab2a-79ad-4d62-9d24-bfaea4cbe3e8",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
-          "@type": "skos:Concept"
-        }
-      ],
-      "name": "Forstamt Billenhagen",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Billenhagen 3",
-        "postalCode": "18182",
-        "addressLocality": "Blankenhagen",
-        "@id": "6b7ef75b-dd8a-4f20-a9f0-2813d0c3ccad",
-        "telephone": "+49 38224447810",
-        "email": "billenhagen@lfoa-mv.de",
-        "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/billenhagen/"
-      },
-      "geo": {
-        "longitude": 12.3584,
-        "@id": "6b7ef75b-dd8a-4f20-a9f0-4c9f3c24b51e",
-        "@type": "GeoCoordinates",
-        "latitude": 54.12363
-      },
-      "dc:slug": "landesforstanstalt-m-v-forstamt-billenhagen",
-      "dc:contentScore": [
-        {
-          "@type": "PropertyValue",
-          "identifier": "internalContentScore",
-          "name": "Interner Content Score",
-          "@id": "6b7ef75b-dd8a-4f20-a9f0-93865b2ca80b",
-          "value": 61.0,
-          "minValue": 0,
-          "maxValue": 100
-        }
-      ]
-    },
-    {
-      "@id": "b33547f2-7051-4457-bfab-ddac001ad394",
-      "@type": [
-        "Place",
-        "Organization",
-        "LocalBusiness",
-        "dcls:LocalBusiness"
-      ],
-      "dc:multilingual": true,
-      "dc:translation": [
-        "de",
-        "en",
-        "pl",
-        "nl"
-      ],
-      "dc:classification": [
-        {
-          "@id": "2b3bb10e-e831-4cbf-b209-2e6383a837cd",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "8d03d556-19bb-4089-ac24-e5942d7b9d6a",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "88c4151d-4c89-46d3-bb7c-3ea08c300dca",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "fc51ff85-0507-49f8-8e33-d5e94e91bbd9",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
-          "@type": "skos:Concept"
-        }
-      ],
-      "name": "MeLa - Landwirtschaftsausstellung in Mühlengeez",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Leute-Wiese 10",
-        "postalCode": "18276",
-        "addressLocality": "Mühlengeez",
-        "@id": "b33547f2-7051-4457-bfab-55e1981e4a0b"
-      },
-      "geo": {
-        "longitude": 12.05056,
-        "@id": "b33547f2-7051-4457-bfab-316d74f933b8",
-        "@type": "GeoCoordinates",
-        "latitude": 53.76862
-      },
-      "dc:slug": "mela-landwirtschaftsausstellung-in-muehlengeez",
-      "dc:contentScore": [
-        {
-          "@type": "PropertyValue",
-          "identifier": "internalContentScore",
-          "name": "Interner Content Score",
-          "@id": "b33547f2-7051-4457-bfab-ee7413f12ead",
-          "value": 61.0,
-          "minValue": 0,
-          "maxValue": 100
-        }
-      ]
-    },
-    {
-      "@id": "8b06e51a-744d-4326-95b2-d0712bfefa28",
-      "@type": [
-        "Place",
-        "Organization",
-        "LocalBusiness",
-        "dcls:LocalBusiness"
-      ],
-      "dc:multilingual": true,
-      "dc:translation": [
-        "de",
-        "en",
-        "pl",
-        "nl"
-      ],
-      "dc:classification": [
-        {
-          "@id": "485a1c62-2a60-401c-a94b-ba3927938bec",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "7f52ce84-9303-4612-a087-7a8fdce75a97",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "f3867e41-e526-4dfa-a105-e04f61f87404",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "ea4ff6dc-6a35-4c6f-ad4f-1e90a0cf29d4",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "fc51ff85-0507-49f8-8e33-d5e94e91bbd9",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
-          "@type": "skos:Concept"
-        }
-      ],
-      "name": "Revierförsterei Carlshof",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Carlshof 1",
-        "postalCode": "17237",
-        "addressLocality": "Blumenholz",
-        "@id": "8b06e51a-744d-4326-95b2-583cb3fa63b7",
-        "telephone": "+49 3981 421060",
-        "url": "https://www.wald-mv.de"
-      },
-      "geo": {
-        "longitude": 13.08666,
-        "@id": "8b06e51a-744d-4326-95b2-3cb05f1d1a04",
-        "@type": "GeoCoordinates",
-        "latitude": 53.40734
-      },
-      "dc:slug": "weihnachtsbaumverkauf-an-der-revierfoersterei-carlshof",
-      "dc:contentScore": [
-        {
-          "@type": "PropertyValue",
-          "identifier": "internalContentScore",
-          "name": "Interner Content Score",
-          "@id": "8b06e51a-744d-4326-95b2-e3a938150711",
-          "value": 61.0,
-          "minValue": 0,
-          "maxValue": 100
-        }
-      ]
-    },
-    {
-      "@id": "9f800a0a-3756-4768-8c24-a84908eb6ed1",
-      "@type": [
-        "CreativeWork",
-        "MediaObject",
-        "ImageObject",
-        "dcls:Bild"
-      ],
-      "dc:multilingual": true,
-      "dc:translation": [
-        "de",
-        "en",
-        "pl",
-        "nl"
-      ],
-      "dc:classification": [
-        {
-          "@id": "ca29fabd-20f2-4795-b2db-f608a1ad8d99",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "6a49109c-8f4a-4c6b-9a2f-59f3b75db9ae",
-          "@type": "skos:Concept"
-        }
-      ],
-      "name": "Motorsägenkurs",
-      "contentUrl": "https://contenthub.tmv.de/asset/9f800a0a-3756-4768-8c24-a84908eb6ed1/n1ocza8mnWlAkSEe4DUyIaXQK3lw3XporycJFCISCLk/1795527390/default/motorsaegenkurs.jpg",
-      "thumbnailUrl": "https://contenthub.tmv.de/asset/9f800a0a-3756-4768-8c24-a84908eb6ed1/bAF959FOUc-czPFpFoGpNCtmlqzjVbAFlqN8UFzDc8c/1795527390/thumb/motorsaegenkurs",
-      "sameAs": "https://imxplatform-cust-tmv.s3.de-west-1.psmanaged.com/media/TMV/teaser-motorsaegenkurse-small_2.jpg",
-      "width": {
-        "@type": "QuantitativeValue",
-        "identifier": "width",
-        "name": "Breite",
-        "unitCode": "E37",
-        "unitText": "pixel",
-        "@id": "9f800a0a-3756-4768-8c24-42e72e4d95f1",
-        "value": 714.0
-      },
-      "height": {
-        "@type": "QuantitativeValue",
-        "identifier": "height",
-        "name": "Höhe",
-        "unitCode": "E37",
-        "unitText": "pixel",
-        "@id": "9f800a0a-3756-4768-8c24-1c7ceaccbb0c",
-        "value": 1000.0
-      },
-      "contentSize": 171160.0,
-      "fileFormat": "image/jpeg",
-      "uploadDate": "2026-11-10",
-      "author": [
-        {
-          "@id": "a21bc459-5112-48ed-ad77-ee92b753507c",
-          "@type": [
-            "Organization",
-            "dcls:Organization"
-          ]
-        }
-      ],
-      "copyrightHolder": [
-        {
-          "@id": "a21bc459-5112-48ed-ad77-ee92b753507c",
-          "@type": [
-            "Organization",
-            "dcls:Organization"
-          ]
-        }
-      ],
-      "mandatoryLicense": false,
-      "dc:webUrl": "https://contenthub.tmv.de/asset/9f800a0a-3756-4768-8c24-a84908eb6ed1/JTaPLONuawhu5scTYkVNZOum-5SaX0MhPfnqB-WoT3k/1795527390/web/motorsaegenkurs",
-      "copyrightNotice": "(c) LFoA M-V / LFoA M-V",
-      "dc:slug": "motorsaegenkurs",
-      "dc:contentScore": [
-        {
-          "@type": "PropertyValue",
-          "identifier": "internalContentScore",
-          "name": "Interner Content Score",
-          "@id": "9f800a0a-3756-4768-8c24-9b911b0093e8",
-          "value": 67.0,
-          "minValue": 0,
-          "maxValue": 100
-        }
-      ]
-    },
-    {
-      "@id": "75bb5a95-1adc-487d-a615-36525e54203c",
-      "@type": [
-        "Place",
-        "Organization",
-        "LocalBusiness",
-        "dcls:LocalBusiness"
-      ],
-      "dc:multilingual": true,
-      "dc:translation": [
-        "de",
-        "en",
-        "pl",
-        "nl"
-      ],
-      "dc:classification": [
-        {
-          "@id": "485a1c62-2a60-401c-a94b-ba3927938bec",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "7f52ce84-9303-4612-a087-7a8fdce75a97",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "f3867e41-e526-4dfa-a105-e04f61f87404",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "fc51ff85-0507-49f8-8e33-d5e94e91bbd9",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
-          "@type": "skos:Concept"
-        }
-      ],
-      "name": "Forstamt Neustrelitz",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Wilhelminenhof 6",
-        "postalCode": "17237",
-        "addressLocality": "Blumenholz",
-        "@id": "75bb5a95-1adc-487d-a615-be1fc650b9a3",
-        "telephone": "+49 3981 421060",
-        "email": "neustrelitz@lfoa-mv.de",
-        "url": "https://www.wald-mv.de"
-      },
-      "geo": {
-        "longitude": 13.14063,
-        "@id": "75bb5a95-1adc-487d-a615-da932ab7c010",
-        "@type": "GeoCoordinates",
-        "latitude": 53.3915
-      },
-      "dc:slug": "landesforstanstalt-m-v-forstamt-neustrelitz",
-      "dc:contentScore": [
-        {
-          "@type": "PropertyValue",
-          "identifier": "internalContentScore",
-          "name": "Interner Content Score",
-          "@id": "75bb5a95-1adc-487d-a615-058a4dbfdd05",
-          "value": 61.0,
-          "minValue": 0,
-          "maxValue": 100
-        }
-      ]
     }
   ],
   "meta": {
-    "total": 4,
+    "total": 3,
     "pages": 1,
     "collection": {
       "id": "746971a3-49fd-4e83-af9e-15a64b9991c3",
