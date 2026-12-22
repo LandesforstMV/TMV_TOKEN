@@ -657,15 +657,605 @@
       "dc:slugifiedName": "traditionelles-weihnachtsbaumblasen-am-23-12-2026-um-10-30-uhr-im-forstamt-grevesmuehlen"
     },
     {
+      "@id": "07213a47-006e-47ec-9398-c8ca6c277fdf",
+      "@type": [
+        "Event",
+        "dcls:Event"
+      ],
+      "dc:entityUrl": "https://contenthub.tmv.de/api/v4/things/07213a47-006e-47ec-9398-c8ca6c277fdf?language=de",
+      "dct:modified": "2026-12-21T14:29:28.374+01:00",
+      "dct:created": "2026-12-21T14:28:58.293+01:00",
+      "dc:touched": "2026-12-21T14:29:28.237+01:00",
+      "dc:multilingual": true,
+      "dc:translation": [
+        "de",
+        "en",
+        "pl",
+        "nl"
+      ],
+      "dc:classification": [
+        {
+          "@id": "275963d5-85f9-4ca8-b937-fb0b7beecc29",
+          "@type": "skos:Concept",
+          "dc:multilingual": true,
+          "dc:translation": [
+            "de",
+            "en"
+          ],
+          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/af22b82f-a914-4762-8845-c487efb66df9/concepts/275963d5-85f9-4ca8-b937-fb0b7beecc29?language=de",
+          "skos:prefLabel": "Blankenhagen",
+          "url": "https://www.wikidata.org/wiki/Q696325",
+          "skos:inScheme": {
+            "@id": "af22b82f-a914-4762-8845-c487efb66df9",
+            "@type": "skos:ConceptScheme"
+          },
+          "skos:broader": {
+            "@id": "c1cbc2d6-bbf3-4177-9bed-13e2114a2892",
+            "@type": "skos:Concept"
+          },
+          "skos:ancestors": [
+            {
+              "@id": "c1cbc2d6-bbf3-4177-9bed-13e2114a2892",
+              "@type": "skos:Concept"
+            },
+            {
+              "@id": "b2298cda-4d1b-4da2-b830-14d0f62ffdb7",
+              "@type": "skos:Concept"
+            },
+            {
+              "@id": "34845a87-4dac-4e96-929b-00d261a84813",
+              "@type": "skos:Concept"
+            },
+            {
+              "@id": "cb76363e-49b1-4dd8-9c37-490d7dddc052",
+              "@type": "skos:Concept"
+            }
+          ],
+          "dct:created": "2024-04-02T14:23:47.433+02:00",
+          "dct:modified": "2026-02-11T08:42:58.223+01:00"
+        },
+        {
+          "@id": "ae0ac702-8e39-4899-8997-f45215b721d0",
+          "@type": "skos:Concept",
+          "dc:multilingual": true,
+          "dc:translation": [
+            "de",
+            "en",
+            "nl",
+            "pl"
+          ],
+          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/322275f7-055a-471c-8ba9-fbc0dac6aa28/concepts/ae0ac702-8e39-4899-8997-f45215b721d0?language=de",
+          "skos:prefLabel": "Seminare, Kurse & Workshops",
+          "skos:inScheme": {
+            "@id": "322275f7-055a-471c-8ba9-fbc0dac6aa28",
+            "@type": "skos:ConceptScheme"
+          },
+          "skos:topConceptOf": {
+            "@id": "322275f7-055a-471c-8ba9-fbc0dac6aa28",
+            "@type": "skos:ConceptScheme"
+          },
+          "dct:created": "2024-04-02T14:23:47.433+02:00",
+          "dct:modified": "2025-08-23T03:38:24.117+02:00"
+        },
+        {
+          "@id": "6a49109c-8f4a-4c6b-9a2f-59f3b75db9ae",
+          "@type": "skos:Concept",
+          "dc:multilingual": true,
+          "dc:translation": [
+            "de",
+            "en",
+            "nl",
+            "pl"
+          ],
+          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/edc98a9a-2112-428e-802e-a43a5f115bfb/concepts/6a49109c-8f4a-4c6b-9a2f-59f3b75db9ae?language=de",
+          "skos:prefLabel": "Forstamt Billenhagen",
+          "skos:inScheme": {
+            "@id": "edc98a9a-2112-428e-802e-a43a5f115bfb",
+            "@type": "skos:ConceptScheme"
+          },
+          "skos:topConceptOf": {
+            "@id": "edc98a9a-2112-428e-802e-a43a5f115bfb",
+            "@type": "skos:ConceptScheme"
+          },
+          "dct:created": "2026-11-06T05:32:35.609+01:00",
+          "dct:modified": "2026-11-06T05:32:40.328+01:00"
+        },
+        {
+          "@id": "ab90ae24-d5e8-4b11-af04-a16aef7b31ca",
+          "@type": "skos:Concept",
+          "dc:multilingual": true,
+          "dc:translation": [
+            "de",
+            "en",
+            "nl",
+            "pl"
+          ],
+          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/2cda2f62-116b-42a3-8bde-f228865d5b26/concepts/ab90ae24-d5e8-4b11-af04-a16aef7b31ca?language=de",
+          "skos:prefLabel": "TMV",
+          "skos:inScheme": {
+            "@id": "2cda2f62-116b-42a3-8bde-f228865d5b26",
+            "@type": "skos:ConceptScheme"
+          },
+          "skos:topConceptOf": {
+            "@id": "2cda2f62-116b-42a3-8bde-f228865d5b26",
+            "@type": "skos:ConceptScheme"
+          },
+          "dct:created": "2024-04-02T14:23:47.433+02:00",
+          "dct:modified": "2025-04-30T13:14:23.586+02:00"
+        },
+        {
+          "@id": "37f61522-9045-414f-a67d-44d87c714937",
+          "@type": "skos:Concept",
+          "dc:multilingual": true,
+          "dc:translation": [
+            "de"
+          ],
+          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/fcd1c0ed-8c0c-46b9-82ed-06aefd6e5150/concepts/37f61522-9045-414f-a67d-44d87c714937?language=de",
+          "skos:prefLabel": "Billenhäger Forst",
+          "skos:inScheme": {
+            "@id": "fcd1c0ed-8c0c-46b9-82ed-06aefd6e5150",
+            "@type": "skos:ConceptScheme"
+          },
+          "skos:topConceptOf": {
+            "@id": "fcd1c0ed-8c0c-46b9-82ed-06aefd6e5150",
+            "@type": "skos:ConceptScheme"
+          },
+          "dct:created": "2024-09-27T10:34:01.501+02:00",
+          "dct:modified": "2024-09-27T10:34:01.511+02:00"
+        },
+        {
+          "@id": "27e4ab2a-79ad-4d62-9d24-bfaea4cbe3e8",
+          "@type": "skos:Concept",
+          "dc:multilingual": true,
+          "dc:translation": [
+            "de"
+          ],
+          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/9dcc482a-a568-4cf7-96bb-9e7b7b836fa5/concepts/27e4ab2a-79ad-4d62-9d24-bfaea4cbe3e8?language=de",
+          "skos:prefLabel": "Meckl. Ostseeküste",
+          "skos:inScheme": {
+            "@id": "9dcc482a-a568-4cf7-96bb-9e7b7b836fa5",
+            "@type": "skos:ConceptScheme"
+          },
+          "skos:topConceptOf": {
+            "@id": "9dcc482a-a568-4cf7-96bb-9e7b7b836fa5",
+            "@type": "skos:ConceptScheme"
+          },
+          "dct:created": "2025-03-25T13:36:41.825+01:00",
+          "dct:modified": "2025-03-25T13:36:41.961+01:00"
+        },
+        {
+          "@id": "1940f6a2-8bff-41b3-a7cc-7b66efdae2b4",
+          "@type": "skos:Concept",
+          "dc:multilingual": true,
+          "dc:translation": [
+            "de"
+          ],
+          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/f4c0b443-01cb-4d72-9199-5741348f771d/concepts/1940f6a2-8bff-41b3-a7cc-7b66efdae2b4?language=de",
+          "skos:prefLabel": "Veranstaltungen",
+          "url": "",
+          "skos:inScheme": {
+            "@id": "f4c0b443-01cb-4d72-9199-5741348f771d",
+            "@type": "skos:ConceptScheme"
+          },
+          "skos:topConceptOf": {
+            "@id": "f4c0b443-01cb-4d72-9199-5741348f771d",
+            "@type": "skos:ConceptScheme"
+          },
+          "dct:created": "2024-07-11T10:35:12.987+02:00",
+          "dct:modified": "2024-07-11T10:36:06.960+02:00"
+        },
+        {
+          "@id": "b6c429e7-a440-4976-868c-10708194fb89",
+          "@type": "skos:Concept",
+          "dc:multilingual": true,
+          "dc:translation": [
+            "de"
+          ],
+          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/7fca767c-889c-443c-92bc-c727043a45c6/concepts/b6c429e7-a440-4976-868c-10708194fb89?language=de",
+          "skos:prefLabel": "Wissen & Kreativität",
+          "url": "",
+          "skos:inScheme": {
+            "@id": "7fca767c-889c-443c-92bc-c727043a45c6",
+            "@type": "skos:ConceptScheme"
+          },
+          "skos:topConceptOf": {
+            "@id": "7fca767c-889c-443c-92bc-c727043a45c6",
+            "@type": "skos:ConceptScheme"
+          },
+          "dct:created": "2025-02-13T11:24:28.867+01:00",
+          "dct:modified": "2025-02-13T11:27:20.980+01:00"
+        },
+        {
+          "@id": "4a29e54f-eb10-491e-a292-b9174af8e217",
+          "@type": "skos:Concept",
+          "dc:multilingual": true,
+          "dc:translation": [
+            "de"
+          ],
+          "dc:entityUrl": "https://contenthub.tmv.de/api/v4/concept_schemes/7f9e6a09-176e-4dc2-8976-44e9b538ecb1/concepts/4a29e54f-eb10-491e-a292-b9174af8e217?language=de",
+          "skos:prefLabel": "Seminare, Kurse & Workshops",
+          "url": "",
+          "skos:inScheme": {
+            "@id": "7f9e6a09-176e-4dc2-8976-44e9b538ecb1",
+            "@type": "skos:ConceptScheme"
+          },
+          "skos:topConceptOf": {
+            "@id": "7f9e6a09-176e-4dc2-8976-44e9b538ecb1",
+            "@type": "skos:ConceptScheme"
+          },
+          "dct:created": "2025-05-15T16:12:31.893+02:00",
+          "dct:modified": "2025-05-15T16:24:27.085+02:00"
+        }
+      ],
+      "name": "Motorsägenkurs zur privaten Brennholzselbstwerbung Forstamt Billenhagen",
+      "startDate": "2027-02-26T08:00:00.000+01:00",
+      "endDate": "2027-02-27T16:00:00.000+01:00",
+      "description": "Motorsägenkurs an 2 Tagen 3 freie/r Platz/ Plätze von 6; Anmeldeschluss: 08.02.2027",
+      "dc:additionalInformation": [
+        {
+          "@id": "bbfc287a-2800-496e-9ec5-5245cacdac05",
+          "@type": [
+            "CreativeWork",
+            "dcls:Ergänzende Information"
+          ],
+          "dc:multilingual": false,
+          "dc:translation": [
+            "de"
+          ],
+          "dc:classification": [
+            {
+              "@id": "e5d04d79-7bb1-430a-b91a-548de676cbd7",
+              "@type": "skos:Concept"
+            },
+            {
+              "@id": "23895df1-85cf-4b59-b9d1-d58b18c052e3",
+              "@type": "skos:Concept"
+            }
+          ],
+          "name": "Kurzbeschreibung",
+          "description": "Motorsägenkurs an 2 Tagen 3 freie/r Platz/ Plätze von 6; Anmeldeschluss: 08.02.2027"
+        },
+        {
+          "@id": "5b643164-177f-4eb9-8be8-4285a3af0fa2",
+          "@type": [
+            "CreativeWork",
+            "dcls:Ergänzende Information"
+          ],
+          "dc:multilingual": false,
+          "dc:translation": [
+            "de"
+          ],
+          "dc:classification": [
+            {
+              "@id": "af994d92-c335-4b84-8818-ec0f15e3a172",
+              "@type": "skos:Concept"
+            },
+            {
+              "@id": "274bc644-3969-4d31-bdb0-5ae86e707376",
+              "@type": "skos:Concept"
+            }
+          ],
+          "name": "Detailbeschreibung",
+          "description": "<p>Motorsägenkurs 3&nbsp;freie/r Platz/ Plätze von 6;</p><p><strong>&nbsp;Abweichend zum Standard:<br> am 26.02.2027 von 08:00 bis ca. 13:00 Uhr Teilnahme an der Theorie<br> am 27.02.2027 von 08:00 bis ca. 12:00 Uhr - Praxisteil</strong><br> Mit dem Motorsägenkurs ist man im privaten Bereich berechtigt, stehendes Holz bis 19cm BHD zu fällen sowie liegendes Holz aufzuarbeiten. Im Kurs werden folgende Inhalte vermittelt: - Arbeitssicherheit und Unfallverhütung - Motorsägenkunde - Betrieb und Arbeiten mit der Motorsäge - Praktische Übungen und Einsatz der Motorsäge. Der Motorsägenkurs findet am Forstamt Billenhagen statt. Für den praktischen Teil wird ein eigenes Fahrzeug benötigt.&nbsp;</p><p>&nbsp;Anmeldung bevorzugt per Mail an billenhagen@lfoa-mv.de. Sie erhalten dann umgehend ein Anmeldeformular sowie eine PDF-Datei mit weiteren Informationen (Alter, Schnittschutz usw.)<br> Anmeldeschluss: 08.02.2027</p>"
+        },
+        {
+          "@id": "9ab72703-6099-407b-b009-0986619feca1",
+          "@type": [
+            "CreativeWork",
+            "dcls:Ergänzende Information"
+          ],
+          "dc:multilingual": false,
+          "dc:translation": [
+            "en"
+          ]
+        },
+        {
+          "@id": "fb86be2e-eeaa-4bf4-8e2f-3735bc3d78c3",
+          "@type": [
+            "CreativeWork",
+            "dcls:Ergänzende Information"
+          ],
+          "dc:multilingual": false,
+          "dc:translation": [
+            "en"
+          ]
+        },
+        {
+          "@id": "8d5a429c-54c1-4a5f-9f15-53de537a5f6e",
+          "@type": [
+            "CreativeWork",
+            "dcls:Ergänzende Information"
+          ],
+          "dc:multilingual": false,
+          "dc:translation": [
+            "pl"
+          ]
+        },
+        {
+          "@id": "54275253-b136-472f-aa3f-6fc5d4868d63",
+          "@type": [
+            "CreativeWork",
+            "dcls:Ergänzende Information"
+          ],
+          "dc:multilingual": false,
+          "dc:translation": [
+            "pl"
+          ]
+        },
+        {
+          "@id": "35e79835-a168-425a-999d-9a2dc404d2f2",
+          "@type": [
+            "CreativeWork",
+            "dcls:Ergänzende Information"
+          ],
+          "dc:multilingual": false,
+          "dc:translation": [
+            "nl"
+          ]
+        },
+        {
+          "@id": "63c90521-94b1-41b8-b934-6607d37193b2",
+          "@type": [
+            "CreativeWork",
+            "dcls:Ergänzende Information"
+          ],
+          "dc:multilingual": false,
+          "dc:translation": [
+            "nl"
+          ]
+        }
+      ],
+      "image": [
+        {
+          "@id": "2f337226-09a6-4928-b4c3-8169e8035997",
+          "@type": [
+            "CreativeWork",
+            "MediaObject",
+            "ImageObject",
+            "dcls:Bild"
+          ],
+          "dc:multilingual": true,
+          "dc:translation": [
+            "de",
+            "en",
+            "pl",
+            "nl"
+          ],
+          "dc:classification": [
+            {
+              "@id": "ca29fabd-20f2-4795-b2db-f608a1ad8d99",
+              "@type": "skos:Concept"
+            },
+            {
+              "@id": "6a49109c-8f4a-4c6b-9a2f-59f3b75db9ae",
+              "@type": "skos:Concept"
+            }
+          ],
+          "name": "teaser-motorsaegenkurse-small_2",
+          "contentUrl": "https://contenthub.tmv.de/asset/2f337226-09a6-4928-b4c3-8169e8035997/jTEuuJ5gHkVytDlYOBtKzhPFBvL3V0-v_w9r2TV52Ac/1797859721/default/teaser-cursussen-kettingzaag-small_2.jpg",
+          "thumbnailUrl": "https://contenthub.tmv.de/asset/2f337226-09a6-4928-b4c3-8169e8035997/B2XeX4CxS2C9_9EuZQVx7GjPdGAW1NZb9C122CI-acI/1797859721/thumb/teaser-cursussen-kettingzaag-small_2",
+          "sameAs": "https://imxplatform-cust-tmv.s3.de-west-1.psmanaged.com/media/TMV/teaser-motorsaegenkurse-small_2_1.jpg",
+          "width": {
+            "@type": "QuantitativeValue",
+            "identifier": "width",
+            "name": "Breite",
+            "unitCode": "E37",
+            "unitText": "pixel",
+            "@id": "2f337226-09a6-4928-b4c3-6bc7cea5a2b7",
+            "value": 714.0
+          },
+          "height": {
+            "@type": "QuantitativeValue",
+            "identifier": "height",
+            "name": "Höhe",
+            "unitCode": "E37",
+            "unitText": "pixel",
+            "@id": "2f337226-09a6-4928-b4c3-355c0a248c4a",
+            "value": 1000.0
+          },
+          "contentSize": 171160.0,
+          "fileFormat": "image/jpeg",
+          "uploadDate": "2026-12-21",
+          "author": [
+            {
+              "@id": "a21bc459-5112-48ed-ad77-ee92b753507c",
+              "@type": [
+                "Organization",
+                "dcls:Organization"
+              ],
+              "dc:multilingual": true,
+              "dc:translation": [
+                "de",
+                "en",
+                "pl",
+                "nl"
+              ],
+              "name": "LFoA M-V",
+              "legalName": "LFoA M-V",
+              "dc:slug": "lfoa-m-v"
+            }
+          ],
+          "copyrightHolder": [
+            {
+              "@id": "0b2f7cda-fbeb-41c3-8afb-254633a9042d",
+              "@type": [
+                "Organization",
+                "dcls:Organization"
+              ]
+            }
+          ],
+          "mandatoryLicense": false,
+          "dc:webUrl": "https://contenthub.tmv.de/asset/2f337226-09a6-4928-b4c3-8169e8035997/iSHCkYFo7PyllqX0G-UHIf4o9YVGZbOBxxaKh69sIQU/1797859721/web/teaser-cursussen-kettingzaag-small_2",
+          "copyrightNotice": "(c) LFoA M-V / LFoA-MV",
+          "dc:slug": "teaser-motorsaegenkurse-small_2",
+          "dc:contentScore": [
+            {
+              "@type": "PropertyValue",
+              "identifier": "internalContentScore",
+              "name": "Interner Content Score",
+              "@id": "2f337226-09a6-4928-b4c3-b2b1fbe8a4ae",
+              "value": 67.0,
+              "minValue": 0,
+              "maxValue": 100
+            }
+          ]
+        }
+      ],
+      "location": [
+        {
+          "@id": "6b7ef75b-dd8a-4f20-a9f0-a05e48c75532",
+          "@type": [
+            "Place",
+            "Organization",
+            "LocalBusiness",
+            "dcls:LocalBusiness"
+          ],
+          "dc:multilingual": true,
+          "dc:translation": [
+            "de",
+            "en",
+            "pl",
+            "nl"
+          ],
+          "dc:classification": [
+            {
+              "@id": "275963d5-85f9-4ca8-b937-fb0b7beecc29",
+              "@type": "skos:Concept"
+            },
+            {
+              "@id": "6a49109c-8f4a-4c6b-9a2f-59f3b75db9ae",
+              "@type": "skos:Concept"
+            },
+            {
+              "@id": "46b37871-6e89-40a5-a011-61ff1d1cd58e",
+              "@type": "skos:Concept"
+            },
+            {
+              "@id": "37f61522-9045-414f-a67d-44d87c714937",
+              "@type": "skos:Concept"
+            },
+            {
+              "@id": "d86c31b2-41de-4cbf-a6ba-50719d00f62f",
+              "@type": "skos:Concept"
+            },
+            {
+              "@id": "27e4ab2a-79ad-4d62-9d24-bfaea4cbe3e8",
+              "@type": "skos:Concept"
+            },
+            {
+              "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
+              "@type": "skos:Concept"
+            }
+          ],
+          "name": "Forstamt Billenhagen",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Billenhagen 3",
+            "postalCode": "18182",
+            "addressLocality": "Blankenhagen",
+            "@id": "6b7ef75b-dd8a-4f20-a9f0-2813d0c3ccad",
+            "telephone": "+49 38224447810",
+            "email": "billenhagen@lfoa-mv.de",
+            "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/billenhagen/"
+          },
+          "geo": {
+            "longitude": 12.3584,
+            "@id": "6b7ef75b-dd8a-4f20-a9f0-4c9f3c24b51e",
+            "@type": "GeoCoordinates",
+            "latitude": 54.12363
+          },
+          "dc:slug": "landesforstanstalt-m-v-forstamt-billenhagen",
+          "dc:contentScore": [
+            {
+              "@type": "PropertyValue",
+              "identifier": "internalContentScore",
+              "name": "Interner Content Score",
+              "@id": "6b7ef75b-dd8a-4f20-a9f0-93865b2ca80b",
+              "value": 61.0,
+              "minValue": 0,
+              "maxValue": 100
+            }
+          ]
+        }
+      ],
+      "eventSchedule": [
+        {
+          "@id": "cce6a6ec-ac7f-4431-9990-b37b25a9d827",
+          "@type": "Schedule",
+          "@context": "https://schema.org/",
+          "inLanguage": "de",
+          "startDate": "2027-02-26",
+          "endDate": "2027-02-27",
+          "startTime": "08:00",
+          "endTime": "16:00",
+          "duration": "P1DT8H",
+          "scheduleTimezone": "Europe/Vienna"
+        }
+      ],
+      "organizer": [
+        {
+          "@id": "6b7ef75b-dd8a-4f20-a9f0-a05e48c75532",
+          "@type": [
+            "Place",
+            "Organization",
+            "LocalBusiness",
+            "dcls:LocalBusiness"
+          ]
+        }
+      ],
+      "offers": [
+        {
+          "@id": "1c9c74da-0d17-40b3-a0c4-778ce4c4cea8",
+          "@type": [
+            "Intangible",
+            "Offer",
+            "dcls:Angebot"
+          ]
+        }
+      ],
+      "sdPublisher": [
+        {
+          "@id": "a21bc459-5112-48ed-ad77-ee92b753507c",
+          "@type": [
+            "Organization",
+            "dcls:Organization"
+          ]
+        }
+      ],
+      "copyrightNotice": "(c) LFoA M-V",
+      "dc:slug": "motorsaegenkurs-zur-privaten-brennholzselbstwerbung-forstamt-billenhagen-1",
+      "dc:contentScore": [
+        {
+          "@type": "PropertyValue",
+          "identifier": "internalContentScore",
+          "name": "Interner Content Score",
+          "@id": "07213a47-006e-47ec-9398-fb127fcc82e6",
+          "value": 60.0,
+          "minValue": 0,
+          "maxValue": 100
+        }
+      ],
+      "imxContentScore": 69.0,
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "imx_tmv",
+          "value": "Event - 187844",
+          "valueReference": "import"
+        }
+      ],
+      "dc:slugifiedName": "motorsaegenkurs-zur-privaten-brennholzselbstwerbung-forstamt-billenhagen"
+    },
+    {
       "@id": "cb200220-0728-40a7-9da8-d25a53fc0cf8",
       "@type": [
         "Event",
         "dcls:Event"
       ],
       "dc:entityUrl": "https://contenthub.tmv.de/api/v4/things/cb200220-0728-40a7-9da8-d25a53fc0cf8?language=de",
-      "dct:modified": "2026-12-13T02:19:19.689+01:00",
+      "dct:modified": "2026-12-21T14:28:54.991+01:00",
       "dct:created": "2026-11-06T05:35:30.423+01:00",
-      "dc:touched": "2026-12-13T02:19:19.689+01:00",
+      "dc:touched": "2026-12-21T14:28:54.991+01:00",
       "dc:multilingual": true,
       "dc:translation": [
         "de",
@@ -1180,7 +1770,7 @@
       ],
       "eventSchedule": [
         {
-          "@id": "e8383d78-e22f-4a12-9b41-7ed59c91a468",
+          "@id": "9e1fbaa4-8482-419e-86bb-ec199a42f4bb",
           "@type": "Schedule",
           "@context": "https://schema.org/",
           "inLanguage": "de",
@@ -1245,7 +1835,7 @@
       "dc:entityUrl": "https://contenthub.tmv.de/api/v4/things/909c14aa-91b8-4b83-9ecb-f9cffa60eb4d?language=de",
       "dct:modified": "2026-11-22T03:27:53.119+01:00",
       "dct:created": "2026-10-20T14:32:28.532+02:00",
-      "dc:touched": "2026-12-20T14:26:04.779+01:00",
+      "dc:touched": "2026-12-22T05:29:35.708+01:00",
       "dc:multilingual": true,
       "dc:translation": [
         "de",
@@ -1821,90 +2411,6 @@
       "dc:slugifiedName": "waldarbeitermeisterschaft-2027"
     },
     {
-      "@id": "9f800a0a-3756-4768-8c24-a84908eb6ed1",
-      "@type": [
-        "CreativeWork",
-        "MediaObject",
-        "ImageObject",
-        "dcls:Bild"
-      ],
-      "dc:multilingual": true,
-      "dc:translation": [
-        "de",
-        "en",
-        "pl",
-        "nl"
-      ],
-      "dc:classification": [
-        {
-          "@id": "ca29fabd-20f2-4795-b2db-f608a1ad8d99",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "6a49109c-8f4a-4c6b-9a2f-59f3b75db9ae",
-          "@type": "skos:Concept"
-        }
-      ],
-      "name": "Motorsägenkurs",
-      "contentUrl": "https://contenthub.tmv.de/asset/9f800a0a-3756-4768-8c24-a84908eb6ed1/n1ocza8mnWlAkSEe4DUyIaXQK3lw3XporycJFCISCLk/1795527390/default/motorsaegenkurs.jpg",
-      "thumbnailUrl": "https://contenthub.tmv.de/asset/9f800a0a-3756-4768-8c24-a84908eb6ed1/bAF959FOUc-czPFpFoGpNCtmlqzjVbAFlqN8UFzDc8c/1795527390/thumb/motorsaegenkurs",
-      "sameAs": "https://imxplatform-cust-tmv.s3.de-west-1.psmanaged.com/media/TMV/teaser-motorsaegenkurse-small_2.jpg",
-      "width": {
-        "@type": "QuantitativeValue",
-        "identifier": "width",
-        "name": "Breite",
-        "unitCode": "E37",
-        "unitText": "pixel",
-        "@id": "9f800a0a-3756-4768-8c24-42e72e4d95f1",
-        "value": 714.0
-      },
-      "height": {
-        "@type": "QuantitativeValue",
-        "identifier": "height",
-        "name": "Höhe",
-        "unitCode": "E37",
-        "unitText": "pixel",
-        "@id": "9f800a0a-3756-4768-8c24-1c7ceaccbb0c",
-        "value": 1000.0
-      },
-      "contentSize": 171160.0,
-      "fileFormat": "image/jpeg",
-      "uploadDate": "2026-11-10",
-      "author": [
-        {
-          "@id": "a21bc459-5112-48ed-ad77-ee92b753507c",
-          "@type": [
-            "Organization",
-            "dcls:Organization"
-          ]
-        }
-      ],
-      "copyrightHolder": [
-        {
-          "@id": "a21bc459-5112-48ed-ad77-ee92b753507c",
-          "@type": [
-            "Organization",
-            "dcls:Organization"
-          ]
-        }
-      ],
-      "mandatoryLicense": false,
-      "dc:webUrl": "https://contenthub.tmv.de/asset/9f800a0a-3756-4768-8c24-a84908eb6ed1/JTaPLONuawhu5scTYkVNZOum-5SaX0MhPfnqB-WoT3k/1795527390/web/motorsaegenkurs",
-      "copyrightNotice": "(c) LFoA M-V / LFoA M-V",
-      "dc:slug": "motorsaegenkurs",
-      "dc:contentScore": [
-        {
-          "@type": "PropertyValue",
-          "identifier": "internalContentScore",
-          "name": "Interner Content Score",
-          "@id": "9f800a0a-3756-4768-8c24-9b911b0093e8",
-          "value": 67.0,
-          "minValue": 0,
-          "maxValue": 100
-        }
-      ]
-    },
-    {
       "@id": "4e7b9354-686f-4af7-8d86-d59b5cbd64f3",
       "@type": [
         "Place",
@@ -2048,70 +2554,6 @@
       ]
     },
     {
-      "@id": "b33547f2-7051-4457-bfab-ddac001ad394",
-      "@type": [
-        "Place",
-        "Organization",
-        "LocalBusiness",
-        "dcls:LocalBusiness"
-      ],
-      "dc:multilingual": true,
-      "dc:translation": [
-        "de",
-        "en",
-        "pl",
-        "nl"
-      ],
-      "dc:classification": [
-        {
-          "@id": "2b3bb10e-e831-4cbf-b209-2e6383a837cd",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "8d03d556-19bb-4089-ac24-e5942d7b9d6a",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "88c4151d-4c89-46d3-bb7c-3ea08c300dca",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "fc51ff85-0507-49f8-8e33-d5e94e91bbd9",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
-          "@type": "skos:Concept"
-        }
-      ],
-      "name": "MeLa - Landwirtschaftsausstellung in Mühlengeez",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Leute-Wiese 10",
-        "postalCode": "18276",
-        "addressLocality": "Mühlengeez",
-        "@id": "b33547f2-7051-4457-bfab-55e1981e4a0b"
-      },
-      "geo": {
-        "longitude": 12.05056,
-        "@id": "b33547f2-7051-4457-bfab-316d74f933b8",
-        "@type": "GeoCoordinates",
-        "latitude": 53.76862
-      },
-      "dc:slug": "mela-landwirtschaftsausstellung-in-muehlengeez",
-      "dc:contentScore": [
-        {
-          "@type": "PropertyValue",
-          "identifier": "internalContentScore",
-          "name": "Interner Content Score",
-          "@id": "b33547f2-7051-4457-bfab-ee7413f12ead",
-          "value": 61.0,
-          "minValue": 0,
-          "maxValue": 100
-        }
-      ]
-    },
-    {
       "@id": "6b7ef75b-dd8a-4f20-a9f0-a05e48c75532",
       "@type": [
         "Place",
@@ -2181,6 +2623,90 @@
           "name": "Interner Content Score",
           "@id": "6b7ef75b-dd8a-4f20-a9f0-93865b2ca80b",
           "value": 61.0,
+          "minValue": 0,
+          "maxValue": 100
+        }
+      ]
+    },
+    {
+      "@id": "2f337226-09a6-4928-b4c3-8169e8035997",
+      "@type": [
+        "CreativeWork",
+        "MediaObject",
+        "ImageObject",
+        "dcls:Bild"
+      ],
+      "dc:multilingual": true,
+      "dc:translation": [
+        "de",
+        "en",
+        "pl",
+        "nl"
+      ],
+      "dc:classification": [
+        {
+          "@id": "ca29fabd-20f2-4795-b2db-f608a1ad8d99",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "6a49109c-8f4a-4c6b-9a2f-59f3b75db9ae",
+          "@type": "skos:Concept"
+        }
+      ],
+      "name": "teaser-motorsaegenkurse-small_2",
+      "contentUrl": "https://contenthub.tmv.de/asset/2f337226-09a6-4928-b4c3-8169e8035997/jTEuuJ5gHkVytDlYOBtKzhPFBvL3V0-v_w9r2TV52Ac/1797859721/default/teaser-cursussen-kettingzaag-small_2.jpg",
+      "thumbnailUrl": "https://contenthub.tmv.de/asset/2f337226-09a6-4928-b4c3-8169e8035997/B2XeX4CxS2C9_9EuZQVx7GjPdGAW1NZb9C122CI-acI/1797859721/thumb/teaser-cursussen-kettingzaag-small_2",
+      "sameAs": "https://imxplatform-cust-tmv.s3.de-west-1.psmanaged.com/media/TMV/teaser-motorsaegenkurse-small_2_1.jpg",
+      "width": {
+        "@type": "QuantitativeValue",
+        "identifier": "width",
+        "name": "Breite",
+        "unitCode": "E37",
+        "unitText": "pixel",
+        "@id": "2f337226-09a6-4928-b4c3-6bc7cea5a2b7",
+        "value": 714.0
+      },
+      "height": {
+        "@type": "QuantitativeValue",
+        "identifier": "height",
+        "name": "Höhe",
+        "unitCode": "E37",
+        "unitText": "pixel",
+        "@id": "2f337226-09a6-4928-b4c3-355c0a248c4a",
+        "value": 1000.0
+      },
+      "contentSize": 171160.0,
+      "fileFormat": "image/jpeg",
+      "uploadDate": "2026-12-21",
+      "author": [
+        {
+          "@id": "a21bc459-5112-48ed-ad77-ee92b753507c",
+          "@type": [
+            "Organization",
+            "dcls:Organization"
+          ]
+        }
+      ],
+      "copyrightHolder": [
+        {
+          "@id": "0b2f7cda-fbeb-41c3-8afb-254633a9042d",
+          "@type": [
+            "Organization",
+            "dcls:Organization"
+          ]
+        }
+      ],
+      "mandatoryLicense": false,
+      "dc:webUrl": "https://contenthub.tmv.de/asset/2f337226-09a6-4928-b4c3-8169e8035997/iSHCkYFo7PyllqX0G-UHIf4o9YVGZbOBxxaKh69sIQU/1797859721/web/teaser-cursussen-kettingzaag-small_2",
+      "copyrightNotice": "(c) LFoA M-V / LFoA-MV",
+      "dc:slug": "teaser-motorsaegenkurse-small_2",
+      "dc:contentScore": [
+        {
+          "@type": "PropertyValue",
+          "identifier": "internalContentScore",
+          "name": "Interner Content Score",
+          "@id": "2f337226-09a6-4928-b4c3-b2b1fbe8a4ae",
+          "value": 67.0,
           "minValue": 0,
           "maxValue": 100
         }
@@ -2298,10 +2824,158 @@
           "maxValue": 100
         }
       ]
+    },
+    {
+      "@id": "b33547f2-7051-4457-bfab-ddac001ad394",
+      "@type": [
+        "Place",
+        "Organization",
+        "LocalBusiness",
+        "dcls:LocalBusiness"
+      ],
+      "dc:multilingual": true,
+      "dc:translation": [
+        "de",
+        "en",
+        "pl",
+        "nl"
+      ],
+      "dc:classification": [
+        {
+          "@id": "2b3bb10e-e831-4cbf-b209-2e6383a837cd",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "8d03d556-19bb-4089-ac24-e5942d7b9d6a",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "88c4151d-4c89-46d3-bb7c-3ea08c300dca",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "fc51ff85-0507-49f8-8e33-d5e94e91bbd9",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
+          "@type": "skos:Concept"
+        }
+      ],
+      "name": "MeLa - Landwirtschaftsausstellung in Mühlengeez",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Leute-Wiese 10",
+        "postalCode": "18276",
+        "addressLocality": "Mühlengeez",
+        "@id": "b33547f2-7051-4457-bfab-55e1981e4a0b"
+      },
+      "geo": {
+        "longitude": 12.05056,
+        "@id": "b33547f2-7051-4457-bfab-316d74f933b8",
+        "@type": "GeoCoordinates",
+        "latitude": 53.76862
+      },
+      "dc:slug": "mela-landwirtschaftsausstellung-in-muehlengeez",
+      "dc:contentScore": [
+        {
+          "@type": "PropertyValue",
+          "identifier": "internalContentScore",
+          "name": "Interner Content Score",
+          "@id": "b33547f2-7051-4457-bfab-ee7413f12ead",
+          "value": 61.0,
+          "minValue": 0,
+          "maxValue": 100
+        }
+      ]
+    },
+    {
+      "@id": "9f800a0a-3756-4768-8c24-a84908eb6ed1",
+      "@type": [
+        "CreativeWork",
+        "MediaObject",
+        "ImageObject",
+        "dcls:Bild"
+      ],
+      "dc:multilingual": true,
+      "dc:translation": [
+        "de",
+        "en",
+        "pl",
+        "nl"
+      ],
+      "dc:classification": [
+        {
+          "@id": "ca29fabd-20f2-4795-b2db-f608a1ad8d99",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "6a49109c-8f4a-4c6b-9a2f-59f3b75db9ae",
+          "@type": "skos:Concept"
+        }
+      ],
+      "name": "Motorsägenkurs",
+      "contentUrl": "https://contenthub.tmv.de/asset/9f800a0a-3756-4768-8c24-a84908eb6ed1/n1ocza8mnWlAkSEe4DUyIaXQK3lw3XporycJFCISCLk/1795527390/default/motorsaegenkurs.jpg",
+      "thumbnailUrl": "https://contenthub.tmv.de/asset/9f800a0a-3756-4768-8c24-a84908eb6ed1/bAF959FOUc-czPFpFoGpNCtmlqzjVbAFlqN8UFzDc8c/1795527390/thumb/motorsaegenkurs",
+      "sameAs": "https://imxplatform-cust-tmv.s3.de-west-1.psmanaged.com/media/TMV/teaser-motorsaegenkurse-small_2.jpg",
+      "width": {
+        "@type": "QuantitativeValue",
+        "identifier": "width",
+        "name": "Breite",
+        "unitCode": "E37",
+        "unitText": "pixel",
+        "@id": "9f800a0a-3756-4768-8c24-42e72e4d95f1",
+        "value": 714.0
+      },
+      "height": {
+        "@type": "QuantitativeValue",
+        "identifier": "height",
+        "name": "Höhe",
+        "unitCode": "E37",
+        "unitText": "pixel",
+        "@id": "9f800a0a-3756-4768-8c24-1c7ceaccbb0c",
+        "value": 1000.0
+      },
+      "contentSize": 171160.0,
+      "fileFormat": "image/jpeg",
+      "uploadDate": "2026-11-10",
+      "author": [
+        {
+          "@id": "a21bc459-5112-48ed-ad77-ee92b753507c",
+          "@type": [
+            "Organization",
+            "dcls:Organization"
+          ]
+        }
+      ],
+      "copyrightHolder": [
+        {
+          "@id": "a21bc459-5112-48ed-ad77-ee92b753507c",
+          "@type": [
+            "Organization",
+            "dcls:Organization"
+          ]
+        }
+      ],
+      "mandatoryLicense": false,
+      "dc:webUrl": "https://contenthub.tmv.de/asset/9f800a0a-3756-4768-8c24-a84908eb6ed1/JTaPLONuawhu5scTYkVNZOum-5SaX0MhPfnqB-WoT3k/1795527390/web/motorsaegenkurs",
+      "copyrightNotice": "(c) LFoA M-V / LFoA M-V",
+      "dc:slug": "motorsaegenkurs",
+      "dc:contentScore": [
+        {
+          "@type": "PropertyValue",
+          "identifier": "internalContentScore",
+          "name": "Interner Content Score",
+          "@id": "9f800a0a-3756-4768-8c24-9b911b0093e8",
+          "value": 67.0,
+          "minValue": 0,
+          "maxValue": 100
+        }
+      ]
     }
   ],
   "meta": {
-    "total": 3,
+    "total": 4,
     "pages": 1,
     "collection": {
       "id": "746971a3-49fd-4e83-af9e-15a64b9991c3",
