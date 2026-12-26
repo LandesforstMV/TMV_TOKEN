@@ -1195,7 +1195,7 @@
       "dc:entityUrl": "https://contenthub.tmv.de/api/v4/things/909c14aa-91b8-4b83-9ecb-f9cffa60eb4d?language=de",
       "dct:modified": "2026-11-22T03:27:53.119+01:00",
       "dct:created": "2026-10-20T14:32:28.532+02:00",
-      "dc:touched": "2026-12-25T05:27:47.631+01:00",
+      "dc:touched": "2026-12-26T05:26:04.796+01:00",
       "dc:multilingual": true,
       "dc:translation": [
         "de",
@@ -1855,145 +1855,6 @@
       ]
     },
     {
-      "@id": "b33547f2-7051-4457-bfab-ddac001ad394",
-      "@type": [
-        "Place",
-        "Organization",
-        "LocalBusiness",
-        "dcls:LocalBusiness"
-      ],
-      "dc:multilingual": true,
-      "dc:translation": [
-        "de",
-        "en",
-        "pl",
-        "nl"
-      ],
-      "dc:classification": [
-        {
-          "@id": "2b3bb10e-e831-4cbf-b209-2e6383a837cd",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "8d03d556-19bb-4089-ac24-e5942d7b9d6a",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "88c4151d-4c89-46d3-bb7c-3ea08c300dca",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "fc51ff85-0507-49f8-8e33-d5e94e91bbd9",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
-          "@type": "skos:Concept"
-        }
-      ],
-      "name": "MeLa - Landwirtschaftsausstellung in Mühlengeez",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Leute-Wiese 10",
-        "postalCode": "18276",
-        "addressLocality": "Mühlengeez",
-        "@id": "b33547f2-7051-4457-bfab-55e1981e4a0b"
-      },
-      "geo": {
-        "longitude": 12.05056,
-        "@id": "b33547f2-7051-4457-bfab-316d74f933b8",
-        "@type": "GeoCoordinates",
-        "latitude": 53.76862
-      },
-      "dc:slug": "mela-landwirtschaftsausstellung-in-muehlengeez",
-      "dc:contentScore": [
-        {
-          "@type": "PropertyValue",
-          "identifier": "internalContentScore",
-          "name": "Interner Content Score",
-          "@id": "b33547f2-7051-4457-bfab-ee7413f12ead",
-          "value": 61.0,
-          "minValue": 0,
-          "maxValue": 100
-        }
-      ]
-    },
-    {
-      "@id": "6c6c70d5-6372-49b6-8b62-60c66cdb7fbf",
-      "@type": [
-        "CreativeWork",
-        "MediaObject",
-        "ImageObject",
-        "dcls:Bild"
-      ],
-      "dc:multilingual": true,
-      "dc:translation": [
-        "de",
-        "en",
-        "pl",
-        "nl"
-      ],
-      "dc:classification": [
-        {
-          "@id": "ca29fabd-20f2-4795-b2db-f608a1ad8d99",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "8d03d556-19bb-4089-ac24-e5942d7b9d6a",
-          "@type": "skos:Concept"
-        }
-      ],
-      "name": "Waldarbeitermeisterschaft",
-      "contentUrl": "https://contenthub.tmv.de/asset/6c6c70d5-6372-49b6-8b62-60c66cdb7fbf/AC1Yo6J5cPTKNnaZt6-rgGUqLLJCN6PRyonHVNOv174/1796045629/default/waldarbeitermeisterschaft.jpg",
-      "thumbnailUrl": "https://contenthub.tmv.de/asset/6c6c70d5-6372-49b6-8b62-60c66cdb7fbf/aXKA0uKwXfTENlejbgAczmor8GT7yaPRd8f9w2lfjVo/1796045629/thumb/waldarbeitermeisterschaft",
-      "sameAs": "https://imxplatform-cust-tmv.s3.de-west-1.psmanaged.com/media/TMV/nl.jpg",
-      "width": {
-        "@type": "QuantitativeValue",
-        "identifier": "width",
-        "name": "Breite",
-        "unitCode": "E37",
-        "unitText": "pixel",
-        "@id": "6c6c70d5-6372-49b6-8b62-8a684a7d849f",
-        "value": 2000.0
-      },
-      "height": {
-        "@type": "QuantitativeValue",
-        "identifier": "height",
-        "name": "Höhe",
-        "unitCode": "E37",
-        "unitText": "pixel",
-        "@id": "6c6c70d5-6372-49b6-8b62-d4f38efcaa62",
-        "value": 2500.0
-      },
-      "contentSize": 589049.0,
-      "fileFormat": "image/jpeg",
-      "uploadDate": "2026-10-20",
-      "copyrightHolder": [
-        {
-          "@id": "6b35e427-0db7-4225-aea7-10c7f19a2ee0",
-          "@type": [
-            "Organization",
-            "dcls:Organization"
-          ]
-        }
-      ],
-      "mandatoryLicense": false,
-      "dc:webUrl": "https://contenthub.tmv.de/asset/6c6c70d5-6372-49b6-8b62-60c66cdb7fbf/yAnh3FUjf-27lIEZz4UWslfwEy9xKSSBSa4OJ44XM3w/1796045629/web/waldarbeitermeisterschaft",
-      "copyrightNotice": "(c) Landesfors MV",
-      "dc:slug": "waldarbeitermeisterschaft",
-      "dc:contentScore": [
-        {
-          "@type": "PropertyValue",
-          "identifier": "internalContentScore",
-          "name": "Interner Content Score",
-          "@id": "6c6c70d5-6372-49b6-8b62-531e7f308286",
-          "value": 67.0,
-          "minValue": 0,
-          "maxValue": 100
-        }
-      ]
-    },
-    {
       "@id": "f6124d85-2413-443a-9837-24f1ed01a125",
       "@type": [
         "Place",
@@ -2061,7 +1922,7 @@
       ]
     },
     {
-      "@id": "6b7ef75b-dd8a-4f20-a9f0-a05e48c75532",
+      "@id": "b33547f2-7051-4457-bfab-ddac001ad394",
       "@type": [
         "Place",
         "Organization",
@@ -2077,27 +1938,19 @@
       ],
       "dc:classification": [
         {
-          "@id": "275963d5-85f9-4ca8-b937-fb0b7beecc29",
+          "@id": "2b3bb10e-e831-4cbf-b209-2e6383a837cd",
           "@type": "skos:Concept"
         },
         {
-          "@id": "6a49109c-8f4a-4c6b-9a2f-59f3b75db9ae",
+          "@id": "8d03d556-19bb-4089-ac24-e5942d7b9d6a",
           "@type": "skos:Concept"
         },
         {
-          "@id": "46b37871-6e89-40a5-a011-61ff1d1cd58e",
+          "@id": "88c4151d-4c89-46d3-bb7c-3ea08c300dca",
           "@type": "skos:Concept"
         },
         {
-          "@id": "37f61522-9045-414f-a67d-44d87c714937",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "d86c31b2-41de-4cbf-a6ba-50719d00f62f",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "27e4ab2a-79ad-4d62-9d24-bfaea4cbe3e8",
+          "@id": "fc51ff85-0507-49f8-8e33-d5e94e91bbd9",
           "@type": "skos:Concept"
         },
         {
@@ -2105,30 +1958,27 @@
           "@type": "skos:Concept"
         }
       ],
-      "name": "Forstamt Billenhagen",
+      "name": "MeLa - Landwirtschaftsausstellung in Mühlengeez",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Billenhagen 3",
-        "postalCode": "18182",
-        "addressLocality": "Blankenhagen",
-        "@id": "6b7ef75b-dd8a-4f20-a9f0-2813d0c3ccad",
-        "telephone": "+49 38224447810",
-        "email": "billenhagen@lfoa-mv.de",
-        "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/billenhagen/"
+        "streetAddress": "Leute-Wiese 10",
+        "postalCode": "18276",
+        "addressLocality": "Mühlengeez",
+        "@id": "b33547f2-7051-4457-bfab-55e1981e4a0b"
       },
       "geo": {
-        "longitude": 12.3584,
-        "@id": "6b7ef75b-dd8a-4f20-a9f0-4c9f3c24b51e",
+        "longitude": 12.05056,
+        "@id": "b33547f2-7051-4457-bfab-316d74f933b8",
         "@type": "GeoCoordinates",
-        "latitude": 54.12363
+        "latitude": 53.76862
       },
-      "dc:slug": "landesforstanstalt-m-v-forstamt-billenhagen",
+      "dc:slug": "mela-landwirtschaftsausstellung-in-muehlengeez",
       "dc:contentScore": [
         {
           "@type": "PropertyValue",
           "identifier": "internalContentScore",
           "name": "Interner Content Score",
-          "@id": "6b7ef75b-dd8a-4f20-a9f0-93865b2ca80b",
+          "@id": "b33547f2-7051-4457-bfab-ee7413f12ead",
           "value": 61.0,
           "minValue": 0,
           "maxValue": 100
@@ -2213,6 +2063,156 @@
           "identifier": "internalContentScore",
           "name": "Interner Content Score",
           "@id": "2f337226-09a6-4928-b4c3-b2b1fbe8a4ae",
+          "value": 67.0,
+          "minValue": 0,
+          "maxValue": 100
+        }
+      ]
+    },
+    {
+      "@id": "6b7ef75b-dd8a-4f20-a9f0-a05e48c75532",
+      "@type": [
+        "Place",
+        "Organization",
+        "LocalBusiness",
+        "dcls:LocalBusiness"
+      ],
+      "dc:multilingual": true,
+      "dc:translation": [
+        "de",
+        "en",
+        "pl",
+        "nl"
+      ],
+      "dc:classification": [
+        {
+          "@id": "275963d5-85f9-4ca8-b937-fb0b7beecc29",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "6a49109c-8f4a-4c6b-9a2f-59f3b75db9ae",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "46b37871-6e89-40a5-a011-61ff1d1cd58e",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "37f61522-9045-414f-a67d-44d87c714937",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "d86c31b2-41de-4cbf-a6ba-50719d00f62f",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "27e4ab2a-79ad-4d62-9d24-bfaea4cbe3e8",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
+          "@type": "skos:Concept"
+        }
+      ],
+      "name": "Forstamt Billenhagen",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Billenhagen 3",
+        "postalCode": "18182",
+        "addressLocality": "Blankenhagen",
+        "@id": "6b7ef75b-dd8a-4f20-a9f0-2813d0c3ccad",
+        "telephone": "+49 38224447810",
+        "email": "billenhagen@lfoa-mv.de",
+        "url": "https://www.wald-mv.de/landesforst-mv/struktur-und-organisation/forstaemter/billenhagen/"
+      },
+      "geo": {
+        "longitude": 12.3584,
+        "@id": "6b7ef75b-dd8a-4f20-a9f0-4c9f3c24b51e",
+        "@type": "GeoCoordinates",
+        "latitude": 54.12363
+      },
+      "dc:slug": "landesforstanstalt-m-v-forstamt-billenhagen",
+      "dc:contentScore": [
+        {
+          "@type": "PropertyValue",
+          "identifier": "internalContentScore",
+          "name": "Interner Content Score",
+          "@id": "6b7ef75b-dd8a-4f20-a9f0-93865b2ca80b",
+          "value": 61.0,
+          "minValue": 0,
+          "maxValue": 100
+        }
+      ]
+    },
+    {
+      "@id": "6c6c70d5-6372-49b6-8b62-60c66cdb7fbf",
+      "@type": [
+        "CreativeWork",
+        "MediaObject",
+        "ImageObject",
+        "dcls:Bild"
+      ],
+      "dc:multilingual": true,
+      "dc:translation": [
+        "de",
+        "en",
+        "pl",
+        "nl"
+      ],
+      "dc:classification": [
+        {
+          "@id": "ca29fabd-20f2-4795-b2db-f608a1ad8d99",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "8d03d556-19bb-4089-ac24-e5942d7b9d6a",
+          "@type": "skos:Concept"
+        }
+      ],
+      "name": "Waldarbeitermeisterschaft",
+      "contentUrl": "https://contenthub.tmv.de/asset/6c6c70d5-6372-49b6-8b62-60c66cdb7fbf/AC1Yo6J5cPTKNnaZt6-rgGUqLLJCN6PRyonHVNOv174/1796045629/default/waldarbeitermeisterschaft.jpg",
+      "thumbnailUrl": "https://contenthub.tmv.de/asset/6c6c70d5-6372-49b6-8b62-60c66cdb7fbf/aXKA0uKwXfTENlejbgAczmor8GT7yaPRd8f9w2lfjVo/1796045629/thumb/waldarbeitermeisterschaft",
+      "sameAs": "https://imxplatform-cust-tmv.s3.de-west-1.psmanaged.com/media/TMV/nl.jpg",
+      "width": {
+        "@type": "QuantitativeValue",
+        "identifier": "width",
+        "name": "Breite",
+        "unitCode": "E37",
+        "unitText": "pixel",
+        "@id": "6c6c70d5-6372-49b6-8b62-8a684a7d849f",
+        "value": 2000.0
+      },
+      "height": {
+        "@type": "QuantitativeValue",
+        "identifier": "height",
+        "name": "Höhe",
+        "unitCode": "E37",
+        "unitText": "pixel",
+        "@id": "6c6c70d5-6372-49b6-8b62-d4f38efcaa62",
+        "value": 2500.0
+      },
+      "contentSize": 589049.0,
+      "fileFormat": "image/jpeg",
+      "uploadDate": "2026-10-20",
+      "copyrightHolder": [
+        {
+          "@id": "6b35e427-0db7-4225-aea7-10c7f19a2ee0",
+          "@type": [
+            "Organization",
+            "dcls:Organization"
+          ]
+        }
+      ],
+      "mandatoryLicense": false,
+      "dc:webUrl": "https://contenthub.tmv.de/asset/6c6c70d5-6372-49b6-8b62-60c66cdb7fbf/yAnh3FUjf-27lIEZz4UWslfwEy9xKSSBSa4OJ44XM3w/1796045629/web/waldarbeitermeisterschaft",
+      "copyrightNotice": "(c) Landesfors MV",
+      "dc:slug": "waldarbeitermeisterschaft",
+      "dc:contentScore": [
+        {
+          "@type": "PropertyValue",
+          "identifier": "internalContentScore",
+          "name": "Interner Content Score",
+          "@id": "6c6c70d5-6372-49b6-8b62-531e7f308286",
           "value": 67.0,
           "minValue": 0,
           "maxValue": 100
