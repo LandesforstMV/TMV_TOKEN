@@ -1195,7 +1195,7 @@
       "dc:entityUrl": "https://contenthub.tmv.de/api/v4/things/909c14aa-91b8-4b83-9ecb-f9cffa60eb4d?language=de",
       "dct:modified": "2026-11-22T03:27:53.119+01:00",
       "dct:created": "2026-10-20T14:32:28.532+02:00",
-      "dc:touched": "2026-12-27T05:27:21.474+01:00",
+      "dc:touched": "2026-12-28T05:29:26.023+01:00",
       "dc:multilingual": true,
       "dc:translation": [
         "de",
@@ -1771,6 +1771,90 @@
       "dc:slugifiedName": "waldarbeitermeisterschaft-2027"
     },
     {
+      "@id": "2f337226-09a6-4928-b4c3-8169e8035997",
+      "@type": [
+        "CreativeWork",
+        "MediaObject",
+        "ImageObject",
+        "dcls:Bild"
+      ],
+      "dc:multilingual": true,
+      "dc:translation": [
+        "de",
+        "en",
+        "pl",
+        "nl"
+      ],
+      "dc:classification": [
+        {
+          "@id": "ca29fabd-20f2-4795-b2db-f608a1ad8d99",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "6a49109c-8f4a-4c6b-9a2f-59f3b75db9ae",
+          "@type": "skos:Concept"
+        }
+      ],
+      "name": "teaser-motorsaegenkurse-small_2",
+      "contentUrl": "https://contenthub.tmv.de/asset/2f337226-09a6-4928-b4c3-8169e8035997/jTEuuJ5gHkVytDlYOBtKzhPFBvL3V0-v_w9r2TV52Ac/1797859721/default/teaser-cursussen-kettingzaag-small_2.jpg",
+      "thumbnailUrl": "https://contenthub.tmv.de/asset/2f337226-09a6-4928-b4c3-8169e8035997/B2XeX4CxS2C9_9EuZQVx7GjPdGAW1NZb9C122CI-acI/1797859721/thumb/teaser-cursussen-kettingzaag-small_2",
+      "sameAs": "https://imxplatform-cust-tmv.s3.de-west-1.psmanaged.com/media/TMV/teaser-motorsaegenkurse-small_2_1.jpg",
+      "width": {
+        "@type": "QuantitativeValue",
+        "identifier": "width",
+        "name": "Breite",
+        "unitCode": "E37",
+        "unitText": "pixel",
+        "@id": "2f337226-09a6-4928-b4c3-6bc7cea5a2b7",
+        "value": 714.0
+      },
+      "height": {
+        "@type": "QuantitativeValue",
+        "identifier": "height",
+        "name": "Höhe",
+        "unitCode": "E37",
+        "unitText": "pixel",
+        "@id": "2f337226-09a6-4928-b4c3-355c0a248c4a",
+        "value": 1000.0
+      },
+      "contentSize": 171160.0,
+      "fileFormat": "image/jpeg",
+      "uploadDate": "2026-12-21",
+      "author": [
+        {
+          "@id": "a21bc459-5112-48ed-ad77-ee92b753507c",
+          "@type": [
+            "Organization",
+            "dcls:Organization"
+          ]
+        }
+      ],
+      "copyrightHolder": [
+        {
+          "@id": "0b2f7cda-fbeb-41c3-8afb-254633a9042d",
+          "@type": [
+            "Organization",
+            "dcls:Organization"
+          ]
+        }
+      ],
+      "mandatoryLicense": false,
+      "dc:webUrl": "https://contenthub.tmv.de/asset/2f337226-09a6-4928-b4c3-8169e8035997/iSHCkYFo7PyllqX0G-UHIf4o9YVGZbOBxxaKh69sIQU/1797859721/web/teaser-cursussen-kettingzaag-small_2",
+      "copyrightNotice": "(c) LFoA M-V / LFoA-MV",
+      "dc:slug": "teaser-motorsaegenkurse-small_2",
+      "dc:contentScore": [
+        {
+          "@type": "PropertyValue",
+          "identifier": "internalContentScore",
+          "name": "Interner Content Score",
+          "@id": "2f337226-09a6-4928-b4c3-b2b1fbe8a4ae",
+          "value": 67.0,
+          "minValue": 0,
+          "maxValue": 100
+        }
+      ]
+    },
+    {
       "@id": "9f800a0a-3756-4768-8c24-a84908eb6ed1",
       "@type": [
         "CreativeWork",
@@ -1849,70 +1933,6 @@
           "name": "Interner Content Score",
           "@id": "9f800a0a-3756-4768-8c24-9b911b0093e8",
           "value": 67.0,
-          "minValue": 0,
-          "maxValue": 100
-        }
-      ]
-    },
-    {
-      "@id": "b33547f2-7051-4457-bfab-ddac001ad394",
-      "@type": [
-        "Place",
-        "Organization",
-        "LocalBusiness",
-        "dcls:LocalBusiness"
-      ],
-      "dc:multilingual": true,
-      "dc:translation": [
-        "de",
-        "en",
-        "pl",
-        "nl"
-      ],
-      "dc:classification": [
-        {
-          "@id": "2b3bb10e-e831-4cbf-b209-2e6383a837cd",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "8d03d556-19bb-4089-ac24-e5942d7b9d6a",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "88c4151d-4c89-46d3-bb7c-3ea08c300dca",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "fc51ff85-0507-49f8-8e33-d5e94e91bbd9",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
-          "@type": "skos:Concept"
-        }
-      ],
-      "name": "MeLa - Landwirtschaftsausstellung in Mühlengeez",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Leute-Wiese 10",
-        "postalCode": "18276",
-        "addressLocality": "Mühlengeez",
-        "@id": "b33547f2-7051-4457-bfab-55e1981e4a0b"
-      },
-      "geo": {
-        "longitude": 12.05056,
-        "@id": "b33547f2-7051-4457-bfab-316d74f933b8",
-        "@type": "GeoCoordinates",
-        "latitude": 53.76862
-      },
-      "dc:slug": "mela-landwirtschaftsausstellung-in-muehlengeez",
-      "dc:contentScore": [
-        {
-          "@type": "PropertyValue",
-          "identifier": "internalContentScore",
-          "name": "Interner Content Score",
-          "@id": "b33547f2-7051-4457-bfab-ee7413f12ead",
-          "value": 61.0,
           "minValue": 0,
           "maxValue": 100
         }
@@ -2061,6 +2081,70 @@
       ]
     },
     {
+      "@id": "b33547f2-7051-4457-bfab-ddac001ad394",
+      "@type": [
+        "Place",
+        "Organization",
+        "LocalBusiness",
+        "dcls:LocalBusiness"
+      ],
+      "dc:multilingual": true,
+      "dc:translation": [
+        "de",
+        "en",
+        "pl",
+        "nl"
+      ],
+      "dc:classification": [
+        {
+          "@id": "2b3bb10e-e831-4cbf-b209-2e6383a837cd",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "8d03d556-19bb-4089-ac24-e5942d7b9d6a",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "88c4151d-4c89-46d3-bb7c-3ea08c300dca",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "fc51ff85-0507-49f8-8e33-d5e94e91bbd9",
+          "@type": "skos:Concept"
+        },
+        {
+          "@id": "1997f51c-02cf-4f0f-a230-9bc497245f18",
+          "@type": "skos:Concept"
+        }
+      ],
+      "name": "MeLa - Landwirtschaftsausstellung in Mühlengeez",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Leute-Wiese 10",
+        "postalCode": "18276",
+        "addressLocality": "Mühlengeez",
+        "@id": "b33547f2-7051-4457-bfab-55e1981e4a0b"
+      },
+      "geo": {
+        "longitude": 12.05056,
+        "@id": "b33547f2-7051-4457-bfab-316d74f933b8",
+        "@type": "GeoCoordinates",
+        "latitude": 53.76862
+      },
+      "dc:slug": "mela-landwirtschaftsausstellung-in-muehlengeez",
+      "dc:contentScore": [
+        {
+          "@type": "PropertyValue",
+          "identifier": "internalContentScore",
+          "name": "Interner Content Score",
+          "@id": "b33547f2-7051-4457-bfab-ee7413f12ead",
+          "value": 61.0,
+          "minValue": 0,
+          "maxValue": 100
+        }
+      ]
+    },
+    {
       "@id": "6b7ef75b-dd8a-4f20-a9f0-a05e48c75532",
       "@type": [
         "Place",
@@ -2130,90 +2214,6 @@
           "name": "Interner Content Score",
           "@id": "6b7ef75b-dd8a-4f20-a9f0-93865b2ca80b",
           "value": 61.0,
-          "minValue": 0,
-          "maxValue": 100
-        }
-      ]
-    },
-    {
-      "@id": "2f337226-09a6-4928-b4c3-8169e8035997",
-      "@type": [
-        "CreativeWork",
-        "MediaObject",
-        "ImageObject",
-        "dcls:Bild"
-      ],
-      "dc:multilingual": true,
-      "dc:translation": [
-        "de",
-        "en",
-        "pl",
-        "nl"
-      ],
-      "dc:classification": [
-        {
-          "@id": "ca29fabd-20f2-4795-b2db-f608a1ad8d99",
-          "@type": "skos:Concept"
-        },
-        {
-          "@id": "6a49109c-8f4a-4c6b-9a2f-59f3b75db9ae",
-          "@type": "skos:Concept"
-        }
-      ],
-      "name": "teaser-motorsaegenkurse-small_2",
-      "contentUrl": "https://contenthub.tmv.de/asset/2f337226-09a6-4928-b4c3-8169e8035997/jTEuuJ5gHkVytDlYOBtKzhPFBvL3V0-v_w9r2TV52Ac/1797859721/default/teaser-cursussen-kettingzaag-small_2.jpg",
-      "thumbnailUrl": "https://contenthub.tmv.de/asset/2f337226-09a6-4928-b4c3-8169e8035997/B2XeX4CxS2C9_9EuZQVx7GjPdGAW1NZb9C122CI-acI/1797859721/thumb/teaser-cursussen-kettingzaag-small_2",
-      "sameAs": "https://imxplatform-cust-tmv.s3.de-west-1.psmanaged.com/media/TMV/teaser-motorsaegenkurse-small_2_1.jpg",
-      "width": {
-        "@type": "QuantitativeValue",
-        "identifier": "width",
-        "name": "Breite",
-        "unitCode": "E37",
-        "unitText": "pixel",
-        "@id": "2f337226-09a6-4928-b4c3-6bc7cea5a2b7",
-        "value": 714.0
-      },
-      "height": {
-        "@type": "QuantitativeValue",
-        "identifier": "height",
-        "name": "Höhe",
-        "unitCode": "E37",
-        "unitText": "pixel",
-        "@id": "2f337226-09a6-4928-b4c3-355c0a248c4a",
-        "value": 1000.0
-      },
-      "contentSize": 171160.0,
-      "fileFormat": "image/jpeg",
-      "uploadDate": "2026-12-21",
-      "author": [
-        {
-          "@id": "a21bc459-5112-48ed-ad77-ee92b753507c",
-          "@type": [
-            "Organization",
-            "dcls:Organization"
-          ]
-        }
-      ],
-      "copyrightHolder": [
-        {
-          "@id": "0b2f7cda-fbeb-41c3-8afb-254633a9042d",
-          "@type": [
-            "Organization",
-            "dcls:Organization"
-          ]
-        }
-      ],
-      "mandatoryLicense": false,
-      "dc:webUrl": "https://contenthub.tmv.de/asset/2f337226-09a6-4928-b4c3-8169e8035997/iSHCkYFo7PyllqX0G-UHIf4o9YVGZbOBxxaKh69sIQU/1797859721/web/teaser-cursussen-kettingzaag-small_2",
-      "copyrightNotice": "(c) LFoA M-V / LFoA-MV",
-      "dc:slug": "teaser-motorsaegenkurse-small_2",
-      "dc:contentScore": [
-        {
-          "@type": "PropertyValue",
-          "identifier": "internalContentScore",
-          "name": "Interner Content Score",
-          "@id": "2f337226-09a6-4928-b4c3-b2b1fbe8a4ae",
-          "value": 67.0,
           "minValue": 0,
           "maxValue": 100
         }
